@@ -268,20 +268,6 @@ footer {
   .site-nav a {
     padding: 0.55rem 0.65rem;
   }
-<header class="site-header">
-  <a class="brand" href="#home">theFoundryHub</a>
-
-  <nav class="site-nav" aria-label="Main navigation">
-    <a href="#company">Company</a>
-    <a href="#projects">Projects</a>
-    <a href="#services">Services</a>
-    <a href="#approach">Approach</a>
-    <a href="#blog">Blog</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <a class="careers-link" href="#careers">Careers</a>
-</header>
   .hero {
     min-height: 0;
     padding: 4rem 1.5rem;
