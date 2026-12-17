@@ -293,7 +293,7 @@ footer {
   max-width: 1000px;
   color: #ffffff;
   font-family: inherit;
-  font-size: clamp(3rem, 8vw, 6rem);
+  font-size: clamp(2.4rem, 6.4vw, 4.8rem);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.04em;
