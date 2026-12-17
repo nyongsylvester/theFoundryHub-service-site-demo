@@ -287,3 +287,53 @@ footer {
     padding: 4rem 1.5rem;
   }
 }
+/* Use Chakra Petch throughout the site */
+:root {
+  font-family: "Chakra Petch", Arial, sans-serif;
+}
+
+/* Dark hero with bright and dim white text */
+.hero {
+  width: 100vw;
+  max-width: none;
+  margin-left: calc(50% - 50vw);
+  min-height: 430px;
+  padding: clamp(4rem, 10vw, 8rem) 8%;
+  background: #111111;
+  color: #ffffff;
+}
+
+.hero h1.hero-title {
+  max-width: 1000px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.rotating-word {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.45);
+  transition: opacity 250ms ease;
+}
+
+.rotating-word.is-fading {
+  opacity: 0;
+}
+
+.hero .hero-kicker {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.hero .hero-description {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 0;
+    padding: 4rem 1.5rem;
+  }
+}
