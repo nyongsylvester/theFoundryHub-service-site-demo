@@ -32,32 +32,33 @@
   <a class="careers-link" href="#careers">Careers</a>
 </header>
     <main>
-      <div class="hero-project-stack">
-      <div class="hero-project-stack">
-      <section id="home" class="hero">
-  <p class="hero-kicker">theFoundryHub · Lagos, Nigeria</p>
+            <div class="hero-project-stack">
+        <section id="home" class="hero">
+          <p class="hero-kicker">theFoundryHub · Lagos, Nigeria</p>
 
-  <h1 class="hero-title">
-  We build <span id="rotating-word" class="rotating-word">brands</span>
-</h1>
+          <h1 class="hero-title">
+            We build <span id="rotating-word" class="rotating-word">brands</span>
+          </h1>
 
-  <p class="hero-description">
-    We help businesses shape clearer ideas into thoughtful brands and useful
-    digital experiences.
-  </p>
-  <a class="hero-cta" href="#projects">Projects</a>
-        </div>
+          <p class="hero-description">
+            We help businesses shape clearer ideas into thoughtful brands and useful
+            digital experiences.
+          </p>
+
+          <a class="hero-cta" href="#projects">Projects</a>
+        </section>
+
         <section id="projects" class="projects-reveal">
-  <div class="projects-panel">
-    <p class="projects-label">PROJECTS</p>
-    <h2>Work in progress. Ideas becoming experiences.</h2>
-    <p>
-      We’ll share completed theFoundryHub projects here, with the process,
-      decisions, and results clearly documented.
-    </p>
-  </div>
-</section>
-</section>
+          <div class="projects-panel">
+            <p class="projects-label">PROJECTS</p>
+            <h2>Work in progress. Ideas becoming experiences.</h2>
+            <p>
+              We’ll share completed theFoundryHub projects here, with the process,
+              decisions, and results clearly documented.
+            </p>
+          </div>
+        </section>
+      </div>
       <section id="services">
         <h2>What we’re building</h2>
 
@@ -101,36 +102,6 @@
     <footer>
       <p>&copy; 2026 theFoundryHub</p>
     </footer>
-    <script>
-      const rotatingWord = document.querySelector("#rotating-word");
-      const words = [
-        "brands",
-        "websites",
-        "experiences",
-        "campaigns",
-        "ideas",
-        "businesses"
-      ];
-
-      if (
-        rotatingWord &&
-        !window.matchMedia("(prefers-reduced-motion: reduce)").matches
-      ) {
-        let wordIndex = 0;
-
-        setInterval(() => {
-          rotatingWord.classList.add("is-fading");
-
-          setTimeout(() => {
-            wordIndex = (wordIndex + 1) % words.length;
-            rotatingWord.textContent = words[wordIndex];
-            rotatingWord.classList.remove("is-fading");
-          }, 250);
-        }, 2000);
-      }
-    </script>
-  </body>
-</html>
     <script>
       const rotatingWord = document.querySelector("#rotating-word");
       const words = [
