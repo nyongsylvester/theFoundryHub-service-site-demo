@@ -315,7 +315,7 @@ footer {
 }
 
 .hero .hero-description {
-  color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
 }
 
 @media (max-width: 600px) {
