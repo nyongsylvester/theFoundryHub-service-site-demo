@@ -17,7 +17,6 @@
     >
   </head>
   <body>
-    <body>
   <header class="site-header">
   <a class="brand" href="#home">theFoundryHub</a>
 
@@ -80,17 +79,46 @@
         </p>
       </section>
 
-      <section id="contact">
-        <section id="contact">
-  <h2>Start a conversation</h2>
-  <p>Have a project in mind? Get in touch.</p>
-  <a class="contact-phone" href="tel:+2349130936881">
-    Call: 0913 093 6881
-  </a>
-</section>
+            <section id="contact">
+        <h2>Start a conversation</h2>
+        <p>Have a project in mind? Get in touch.</p>
+        <a class="contact-phone" href="tel:+2349130936881">
+          Call: 0913 093 6881
+        </a>
       </section>
     </main>
 
     <footer>
       <p>&copy; 2026 theFoundryHub</p>
     </footer>
+
+    <script>
+      const rotatingWord = document.querySelector("#rotating-word");
+      const words = [
+        "brands",
+        "websites",
+        "experiences",
+        "campaigns",
+        "ideas",
+        "businesses"
+      ];
+
+      if (
+        rotatingWord &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        let wordIndex = 0;
+
+        setInterval(() => {
+          rotatingWord.classList.add("is-fading");
+
+          setTimeout(() => {
+            wordIndex = (wordIndex + 1) % words.length;
+            rotatingWord.textContent = words[wordIndex];
+            rotatingWord.classList.remove("is-fading");
+          }, 250);
+        }, 2000);
+      }
+    </script>
+  </body>
+</html>
