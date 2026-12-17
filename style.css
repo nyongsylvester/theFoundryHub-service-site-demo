@@ -249,6 +249,7 @@ footer {
 
 .hero-cta:hover,
 .hero-cta:focus-visible {
+  font-size: 14px;
   background: #24574e;
 }
 
@@ -293,7 +294,7 @@ footer {
   max-width: 1000px;
   color: #ffffff;
   font-family: inherit;
-  font-size: clamp(2.4rem, 6.4vw, 4.8rem);
+  font-size: clamp(1.1rem, 3.2vw, 2.4rem);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.04em;
