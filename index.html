@@ -91,7 +91,36 @@
     <footer>
       <p>&copy; 2026 theFoundryHub</p>
     </footer>
+    <script>
+      const rotatingWord = document.querySelector("#rotating-word");
+      const words = [
+        "brands",
+        "websites",
+        "experiences",
+        "campaigns",
+        "ideas",
+        "businesses"
+      ];
 
+      if (
+        rotatingWord &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        let wordIndex = 0;
+
+        setInterval(() => {
+          rotatingWord.classList.add("is-fading");
+
+          setTimeout(() => {
+            wordIndex = (wordIndex + 1) % words.length;
+            rotatingWord.textContent = words[wordIndex];
+            rotatingWord.classList.remove("is-fading");
+          }, 250);
+        }, 2000);
+      }
+    </script>
+  </body>
+</html>
     <script>
       const rotatingWord = document.querySelector("#rotating-word");
       const words = [
