@@ -232,7 +232,7 @@ footer {
   max-width: 600px;
   margin: 1.5rem 0 0;
   color: #555b63;
-  font-size: 1.1rem;
+  font-size: 1.5rem;
   line-height: 1.7;
 }
 
@@ -294,7 +294,7 @@ footer {
   max-width: 1000px;
   color: #ffffff;
   font-family: inherit;
-  font-size: clamp(1.1rem, 3.2vw, 2.4rem);
+  font-size: clamp(1.5rem, 4.32vw, 3.24rem);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.04em;
@@ -389,5 +389,90 @@ body {
 @media (max-width: 600px) {
   .projects-panel {
     padding: 3rem 1.5rem;
+  }
+}
+/* Larger centered navigation with Careers on the right */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) auto minmax(100px, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 5%;
+  background-color: #111111;
+  transition: background-color 200ms ease;
+}
+
+.site-header .brand {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.site-nav {
+  grid-column: 2;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.site-nav a {
+  padding: 0.65rem 0.55rem;
+  color: #999999;
+  font-size: 1.025rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.careers-link {
+  grid-column: 3;
+  justify-self: end;
+  padding: 0.7rem 0.9rem;
+  border-radius: 4px;
+  background-color: #16735c;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.careers-link:hover,
+.careers-link:focus-visible {
+  background-color: #24574e;
+}
+
+/* Show the orange Projects color behind the menu while that section is in view */
+.site-header.is-over-projects {
+  background-color: #ff4200;
+}
+
+.site-header.is-over-projects .site-nav a {
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    grid-template-columns: 1fr auto;
+  }
+
+  .site-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: center;
+  }
+
+  .careers-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
   }
 }
