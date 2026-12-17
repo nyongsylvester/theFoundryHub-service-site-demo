@@ -129,6 +129,25 @@
           }, 250);
         }, 2000);
       }
+            const siteHeader = document.querySelector(".site-header");
+      const projectsSection = document.querySelector("#projects");
+
+      if (siteHeader && projectsSection) {
+        const headerProjectObserver = new IntersectionObserver(
+          ([entry]) => {
+            const projectsIsBehindHeader =
+              entry.isIntersecting && entry.intersectionRatio >= 0.98;
+
+            siteHeader.classList.toggle(
+              "is-over-projects",
+              projectsIsBehindHeader
+            );
+          },
+          { threshold: [0, 0.98] }
+        );
+
+        headerProjectObserver.observe(projectsSection);
+      }
     </script>
   </body>
 </html>
