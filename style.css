@@ -443,16 +443,6 @@ body {
 .careers-link:focus-visible {
   background-color: #24574e;
 }
-
-/* Show the orange Projects color behind the menu while that section is in view */
-.site-header.is-over-projects {
-  background-color: #ff4200;
-}
-
-.site-header.is-over-projects .site-nav a {
-  color: #ffffff;
-}
-
 @media (max-width: 900px) {
   .site-header {
     grid-template-columns: 1fr auto;
