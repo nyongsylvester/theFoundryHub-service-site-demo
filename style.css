@@ -550,3 +550,8 @@ body {
     position: relative;
   }
 }
+/* Page views: Company is its own page, everything else is Home */
+body:not(.view-company) #company-view,
+body.view-company #home-view {
+  display: none;
+}
