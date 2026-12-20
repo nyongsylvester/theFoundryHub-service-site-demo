@@ -555,3 +555,27 @@ body:not(.view-company) #company-view,
 body.view-company #home-view {
   display: none;
 }
+/* Projects: plain section, no orange sliding panel */
+.hero-project-stack > #home,
+.hero-project-stack > #projects {
+  position: static;
+}
+
+.hero-project-stack > #projects {
+  width: auto;
+  min-height: auto;
+  margin-left: 0;
+  background: transparent;
+  color: #111111;
+}
+
+.projects-panel {
+  min-height: auto;
+  padding: 4rem 1.5rem;
+}
+
+.projects-label,
+.projects-panel h2,
+.projects-panel > p:last-child {
+  color: #111111;
+}
