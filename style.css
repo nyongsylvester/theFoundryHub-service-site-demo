@@ -573,7 +573,34 @@ body.view-company #home-view {
   min-height: auto;
   padding: 4rem 1.5rem;
 }
+/* Menu panel: stays on top while the page scrolls behind it */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(17, 17, 17, 0.75);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
 
+@media (max-width: 900px) {
+  .site-nav {
+    min-width: 0;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .site-nav a {
+    flex: 0 0 auto;
+    font-size: 0.9rem;
+  }
+}
 .projects-label,
 .projects-panel h2,
 .projects-panel > p:last-child {
