@@ -32,33 +32,37 @@
   <a class="careers-link" href="#careers">Careers</a>
 </header>
     <main>
-            <div class="hero-project-stack">
-              <div class="company-scroll-stack">
-  <section id="company" class="company-panel" aria-label="Company introduction">
-    <img
-      class="company-storefront"
-      src="thefoundryhub-storefront.png"
-      alt="Illustrated theFoundryHub storefront"
-      width="499"
-      height="499"
-    >
-  </section>
+    <div id="company-view" class="page-view">
+      <div class="company-scroll-stack">
+        <section id="company" class="company-panel" aria-label="Company introduction">
+          <img
+            class="company-storefront"
+            src="thefoundryhub-storefront.png"
+            alt="Illustrated theFoundryHub storefront"
+            width="499"
+            height="499"
+          >
+        </section>
 
-  <section
-    id="company-story"
-    class="company-story-panel"
-    aria-labelledby="company-story-title"
-  >
-    <div class="company-story-content">
-      <h2 id="company-story-title">A house where ideas take form.</h2>
-      <p>
-        We’re shaping theFoundryHub as a practical hub for marketing structure,
-        design, websites, and customer experiences—helping businesses turn
-        clearer ideas into useful digital experiences.
-      </p>
+        <section
+          id="company-story"
+          class="company-story-panel"
+          aria-labelledby="company-story-title"
+        >
+          <div class="company-story-content">
+            <h2 id="company-story-title">A house where ideas take form.</h2>
+            <p>
+              We’re shaping theFoundryHub as a practical hub for marketing structure,
+              design, websites, and customer experiences—helping businesses turn
+              clearer ideas into useful digital experiences.
+            </p>
+          </div>
+        </section>
+      </div>
     </div>
-  </section>
-</div>
+
+    <div id="home-view" class="page-view">
+      <div class="hero-project-stack">
         <section id="home" class="hero">
           <p class="hero-kicker">theFoundryHub · Lagos, Nigeria</p>
 
@@ -123,6 +127,7 @@
           Call: 0913 093 6881
         </a>
       </section>
+      </div>
     </main>
 
     <footer>
@@ -155,6 +160,27 @@
           }, 250);
         }, 2000);
       }
+    </script>
+        <script>
+      const companyHashes = ["#company", "#company-story"];
+
+      function showView() {
+        const hash = window.location.hash;
+        const isCompany = companyHashes.includes(hash);
+        document.body.classList.toggle("view-company", isCompany);
+
+        requestAnimationFrame(() => {
+          if (isCompany || !hash) {
+            window.scrollTo(0, 0);
+            return;
+          }
+          const target = document.querySelector(hash);
+          if (target) target.scrollIntoView();
+        });
+      }
+
+      window.addEventListener("hashchange", showView);
+      showView();
     </script>
   </body>
 </html>
