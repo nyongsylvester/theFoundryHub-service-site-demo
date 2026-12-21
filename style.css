@@ -1474,3 +1474,77 @@ body {
 footer {
   margin-bottom: 0;
 }
+/* Footer: match the copying site (layout and menu letter style) */
+.site-footer {
+  padding-right: 4%;
+  padding-left: 4%;
+  font-family: "Chakra Petch", Arial, sans-serif;
+}
+
+.footer-subscribe h3 {
+  color: #ffffff;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+}
+
+/* Wide email box and orange Subscribe with a shadow */
+.subscribe-form {
+  gap: 0.9rem;
+}
+
+.subscribe-form input {
+  flex: 0 1 min(34vw, 640px);
+  height: 3.9rem;
+  padding: 0 1.4rem;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: #181818;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+.subscribe-form button {
+  height: 3.9rem;
+  padding: 0 2rem;
+  box-shadow: 4px 5px 8px rgba(0, 0, 0, 0.5);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* White icons, no boxes */
+.footer-socials {
+  gap: 1.4rem;
+}
+
+.social-icon {
+  width: auto;
+  height: auto;
+  border: 0;
+  color: #ffffff;
+}
+
+.social-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* Bigger, more visible wordmark */
+.footer-wordmark {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 12vw;
+  font-weight: 800;
+}
+
+/* Bottom line in the menu's letter style */
+.footer-bottom {
+  align-items: flex-end;
+  border-top: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.footer-links {
+  gap: 2rem;
+}
