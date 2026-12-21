@@ -1305,3 +1305,50 @@ html::-webkit-scrollbar-thumb:hover {
     transform: none;
   }
 }
+/* White section behind the footer, with the Start your journey text at the top */
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100svh - 7rem);
+  padding-top: 4rem;
+  background: #ffffff;
+}
+
+.footer-cta {
+  padding: 0 8%;
+}
+
+.footer-cta h2 {
+  margin: 0 0 1rem;
+  color: #111111;
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  line-height: 1.05;
+}
+
+.footer-cta p {
+  max-width: 560px;
+  margin: 0 0 1.5rem;
+  color: #444444;
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+}
+
+.footer-cta-button {
+  display: inline-block;
+  padding: 1rem 1.8rem;
+  border-radius: 4px;
+  background: #f4a653;
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-cta-button:hover {
+  background: #e08f3a;
+}
+
+/* The black panel now sits at the bottom of the white section */
+.site-footer {
+  min-height: 0;
+  margin: 2rem 1rem 1rem;
+}
