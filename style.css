@@ -1286,3 +1286,22 @@ html::-webkit-scrollbar-thumb:hover {
     justify-self: start;
   }
 }
+/* Footer: socials higher, Stay Updated colour, icon colour */
+.footer-socials {
+  transform: translateY(-1.5rem);
+}
+
+.footer-subscribe h3 {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.social-icon {
+  color: #ff4200;
+  border-color: #ff4200;
+}
+
+@media (max-width: 700px) {
+  .footer-socials {
+    transform: none;
+  }
+}
