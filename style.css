@@ -954,3 +954,32 @@ body.view-company {
   max-width: 800px;
   font-size: clamp(1.1rem, 1.8vw, 1.4rem);
 }
+/* Home text reduced 15% */
+.hero .hero-kicker {
+  font-size: 0.935rem;
+}
+
+.hero h1.hero-title {
+  font-size: clamp(2.21rem, 6.375vw, 5.1rem);
+}
+
+.hero .hero-description {
+  font-size: clamp(1.02rem, 1.87vw, 1.53rem);
+}
+
+.hero .hero-cta {
+  padding: 0.8925rem 1.36rem;
+  font-size: 0.935rem;
+}
+
+.hero-project-stack > #projects .projects-label {
+  font-size: 0.8925rem;
+}
+
+.hero-project-stack > #projects .projects-panel h2 {
+  font-size: clamp(1.87rem, 4.675vw, 3.825rem);
+}
+
+.hero-project-stack > #projects .projects-panel > p:last-child {
+  font-size: clamp(0.935rem, 1.53vw, 1.19rem);
+}
