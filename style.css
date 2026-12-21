@@ -1548,3 +1548,34 @@ footer {
 .footer-links {
   gap: 2rem;
 }
+/* Footer panel matches the menu panel: same edges, same angled corners, top sits just under the menu */
+.footer-section {
+  padding-bottom: 1rem;
+}
+
+.site-footer {
+  min-height: calc(100svh - var(--header-bottom, 5.5rem) - 1.5rem);
+  margin: 0 1rem;
+  border: 1px solid #111111;
+  border-radius: 0;
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+  justify-content: flex-start;
+}
+
+/* Stay Updated and the icons use the same colour as the wordmark */
+.footer-subscribe h3,
+.social-icon {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Wordmark moved up, © line and links right under it */
+.footer-wordmark {
+  margin: 9svh 0 1rem;
+}
+
+.footer-bottom {
+  margin-top: 0;
+}
