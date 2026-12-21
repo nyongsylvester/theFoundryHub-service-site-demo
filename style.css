@@ -862,3 +862,52 @@ body.view-company {
     font-size: 1.11rem;
   }
 }
+/* Home: shorter black hero, blue panel peeking at the bottom and sliding up over it */
+#home.hero {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  overflow: hidden;
+  min-height: calc(100svh - 5rem + 28px);
+  padding-bottom: clamp(5rem, 14vw, 11rem);
+  clip-path: none;
+}
+
+/* Big faded name at the bottom of the black hero */
+#home.hero::after {
+  content: "theFoundryHub";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.5rem;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 10.5vw;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.07);
+  pointer-events: none;
+}
+
+/* Blue panel (same blue as the Company page) with angled top corners */
+.hero-project-stack > #projects {
+  position: relative;
+  z-index: 2;
+  width: 100vw;
+  min-height: 100svh;
+  margin-left: calc(50% - 50vw);
+  margin-top: -28px;
+  padding: 0;
+  background: linear-gradient(90deg, #5a9acb 0%, #6db5dd 30%, #92cee9 72%, #96d0ea 100%);
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
+
+.hero-project-stack > #projects .projects-panel {
+  min-height: 100svh;
+  justify-content: flex-start;
+  padding: 7rem 8% 4rem;
+}
