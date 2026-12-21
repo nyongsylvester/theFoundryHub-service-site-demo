@@ -1352,3 +1352,29 @@ html::-webkit-scrollbar-thumb:hover {
   min-height: 0;
   margin: 2rem 1rem 1rem;
 }
+/* Black panel moved up to start where "Got an idea..." starts */
+.footer-section {
+  justify-content: flex-start;
+}
+
+.footer-cta {
+  padding-bottom: 1.5rem;
+}
+
+.footer-cta h2 {
+  margin: 0;
+}
+
+.site-footer {
+  flex: 1 1 auto;
+  justify-content: space-between;
+  margin: 0 1rem 1rem;
+  padding-top: 2.5rem;
+}
+
+.footer-cta-text p {
+  max-width: 560px;
+  margin: 0 0 1.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+}
