@@ -736,3 +736,20 @@ html {
 body.view-company .site-header {
   border-color: #6caed8;
 }
+/* Page colour around the panels matches each page */
+body.view-company {
+  background: linear-gradient(90deg, #5a9acb 0%, #6db5dd 30%, #92cee9 72%, #96d0ea 100%);
+}
+
+@media (max-width: 600px) {
+  body.view-company {
+    background: #75b3da;
+  }
+}
+
+/* Home: black hero runs edge to edge, so no light lines around it */
+#home.hero {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  border-radius: 0 0 18px 18px;
+}
