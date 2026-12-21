@@ -1579,3 +1579,78 @@ footer {
 .footer-bottom {
   margin-top: 0;
 }
+/* ===== Footer: final version that matches the copying site (keep this last) ===== */
+footer.site-footer {
+  --footer-faint: rgba(255, 255, 255, 0.5);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: calc(100svh - var(--header-bottom, 5.6rem) - 1.5rem);
+  margin: 0 1rem;
+  padding: 3rem 3.5% 2rem;
+  border: 0;
+  background: #111111;
+  color: #ffffff;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
+
+body {
+  padding-bottom: 0;
+}
+
+.footer-section {
+  padding-bottom: 1rem;
+}
+
+footer.site-footer .footer-subscribe h3,
+footer.site-footer .social-icon {
+  color: var(--footer-faint);
+}
+
+/* Wordmark sits in the middle, © line and links sit at the bottom */
+footer.site-footer .footer-wordmark {
+  margin: auto 0;
+  padding: 1.5rem 0;
+  overflow: hidden;
+  color: var(--footer-faint);
+  font-size: 12vw;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+footer.site-footer .footer-bottom {
+  margin: 0;
+  padding-top: 0;
+  border: 0;
+}
+
+@media (max-width: 700px) {
+  footer.site-footer {
+    padding: 2rem 1.25rem 1.5rem;
+  }
+
+  footer.site-footer .footer-wordmark {
+    font-size: 10.5vw;
+  }
+
+  footer.site-footer .subscribe-form input {
+    flex: 1 1 auto;
+  }
+
+  footer.site-footer .subscribe-form button {
+    padding: 0 1.1rem;
+  }
+
+  footer.site-footer .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}
