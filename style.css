@@ -1692,3 +1692,12 @@ footer.site-footer .footer-wordmark {
 footer.site-footer .footer-wordmark {
   color: rgba(255, 255, 255, 0.75);
 }
+/* Footer moved up to sit right under the menu panel, separated by a white line */
+footer.site-footer {
+  min-height: calc(100svh - var(--header-bottom, 5.6rem) - 1rem - 1px);
+  border-top: 3px solid #ffffff;
+}
+/* Footer wordmark: faint but still visible */
+footer.site-footer .footer-wordmark {
+  color: rgba(255, 255, 255, 0.2);
+}
