@@ -169,6 +169,13 @@
         const isCompany = companyHashes.includes(hash);
         document.body.classList.toggle("view-company", isCompany);
 
+              document.querySelectorAll(".site-nav a, .careers-link").forEach((link) => {
+          const href = link.getAttribute("href");
+          const active =
+            href === hash || (href === "#company" && isCompany);
+          link.classList.toggle("is-active", active);
+        });
+
         requestAnimationFrame(() => {
           if (isCompany || !hash) {
             window.scrollTo(0, 0);
