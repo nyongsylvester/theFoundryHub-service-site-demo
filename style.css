@@ -827,3 +827,38 @@ body.view-company {
     font-size: 1.31rem;
   }
 }
+/* Menu (reduced 15%) + orange (sign colour from the company image) */
+:root {
+  --brand-orange: #f4a653;
+  --brand-orange-dark: #e08f3a;
+}
+
+.site-nav a {
+  padding: 0.69rem 0.585rem;
+  font-size: 1.275rem;
+}
+
+.careers-link {
+  padding: 0.744rem 0.956rem;
+  font-size: 0.871rem;
+  background-color: var(--brand-orange-dark);
+}
+
+.careers-link:hover,
+.careers-link:focus-visible,
+.careers-link.is-active {
+  background-color: var(--brand-orange-dark);
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a.is-active {
+  background: var(--brand-orange);
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .site-nav a {
+    font-size: 1.11rem;
+  }
+}
