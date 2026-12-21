@@ -1015,3 +1015,26 @@ body.view-company {
 #services {
   min-height: 50svh;
 }
+/* Custom scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #5b5b5b #111111;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #5b5b5b;
+  border-radius: 999px;
+  border: 2px solid #111111;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #f4a653;
+}
