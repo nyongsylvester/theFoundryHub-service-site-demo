@@ -1387,3 +1387,90 @@ html::-webkit-scrollbar-thumb:hover {
   min-height: calc(100svh - 7rem);
   padding-top: 3rem;
 }
+/* Menu text 25% bigger */
+.site-nav a {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .site-nav a {
+    font-size: 1.3rem;
+  }
+}
+
+/* Orange (the colour of the sign) for Careers, hover and the current page */
+.careers-link {
+  background-color: #f2af59;
+  color: #111111;
+}
+
+.careers-link:hover,
+.careers-link:focus-visible {
+  background-color: #e89a3c;
+  color: #111111;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a:active,
+.site-nav a[aria-current="page"] {
+  background: #f2af59;
+  color: #111111;
+}
+
+/* Footer: tall black panel with a huge wordmark, like the copying site */
+footer {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: calc(100vh - 7.3rem);
+  min-height: calc(100svh - 7.3rem);
+  margin: 1rem;
+  padding: 2rem 2rem 2.5rem;
+  background: #111111;
+  color: #ffffff;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px, 100% calc(100% - 28px),
+    calc(100% - 28px) 100%, 28px 100%, 0 calc(100% - 28px), 0 28px
+  );
+}
+
+.footer-wordmark {
+  margin: auto 0 0;
+  color: #d9d8d3;
+  font-size: calc((100vw - 6rem) / 7.1);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+
+.footer-copy {
+  margin: 3rem 0 0;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  footer {
+    min-height: calc(100vh - 10.5rem);
+    min-height: calc(100svh - 10.5rem);
+  }
+}
+
+/* No stray lines around the menu box, and no light strip under the footer */
+.site-header,
+body.view-company .site-header {
+  border-color: transparent;
+}
+
+body {
+  padding-bottom: 1rem;
+}
+
+footer {
+  margin-bottom: 0;
+}
