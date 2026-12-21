@@ -1654,3 +1654,37 @@ footer.site-footer .footer-bottom {
     gap: 0.75rem;
   }
 }
+/* ===== Footer fine-tune: sizes and spacing closer to the copying site ===== */
+footer.site-footer {
+  padding: 3.5rem 4.2% 3rem;
+}
+
+footer.site-footer .footer-subscribe h3 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+}
+
+footer.site-footer .subscribe-form input,
+footer.site-footer .subscribe-form button {
+  height: 3.1rem;
+}
+
+footer.site-footer .subscribe-form input {
+  font-size: 1rem;
+}
+
+footer.site-footer .subscribe-form button {
+  font-size: 1rem;
+}
+
+footer.site-footer .footer-socials {
+  gap: 1.1rem;
+}
+
+footer.site-footer .social-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+footer.site-footer .footer-wordmark {
+  font-weight: 700;
+}
