@@ -1093,3 +1093,19 @@ html::-webkit-scrollbar-thumb:hover {
     display: none !important;
   }
 }
+/* Scroller: short, heavy, strong shadow */
+.custom-scroller {
+  width: 16px;
+  opacity: 0.65;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.6))
+    drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+.custom-scroller-thumb {
+  background: #7b8190;
+}
+
+.custom-scroller:hover .custom-scroller-thumb,
+.custom-scroller.is-dragging .custom-scroller-thumb {
+  background: #2a2d34;
+}
