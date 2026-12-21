@@ -1003,3 +1003,12 @@ body.view-company {
   color: #111111;
   font-size: clamp(1.8rem, 3.5vw, 2.8rem);
 }
+/* Plain blue panel: hide the text and cards inside it */
+.hero-project-stack > #projects .projects-panel,
+#services > * {
+  display: none;
+}
+
+#services {
+  min-height: 50svh;
+}
