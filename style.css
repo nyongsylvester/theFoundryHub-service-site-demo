@@ -1701,3 +1701,15 @@ footer.site-footer {
 footer.site-footer .footer-wordmark {
   color: rgba(255, 255, 255, 0.09);
 }
+/* Faint text at 0.23: footer (Stay Updated, icons, wordmark) and menu links */
+footer.site-footer {
+  --footer-faint: rgba(255, 255, 255, 0.23);
+}
+
+footer.site-footer .footer-wordmark {
+  color: var(--footer-faint);
+}
+
+.site-header .site-nav a:not(:hover):not(:focus-visible):not(.is-active):not([aria-current="page"]) {
+  color: rgba(255, 255, 255, 0.23);
+}
