@@ -265,5 +265,20 @@
         update();
       })();
     </script>
+        <script>
+      (function () {
+        const header = document.querySelector(".site-header");
+        if (!header) return;
+        function setHeaderBottom() {
+          document.documentElement.style.setProperty(
+            "--header-bottom",
+            header.getBoundingClientRect().bottom + "px"
+          );
+        }
+        setHeaderBottom();
+        window.addEventListener("resize", setHeaderBottom);
+        window.addEventListener("load", setHeaderBottom);
+      })();
+    </script>
   </body>
 </html>
