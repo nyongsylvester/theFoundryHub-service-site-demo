@@ -753,3 +753,42 @@ body.view-company {
   margin-left: calc(50% - 50vw);
   border-radius: 0 0 18px 18px;
 }
+/* Bigger menu text */
+.site-nav a {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 900px) {
+  .site-nav a {
+    font-size: 1.05rem;
+  }
+}
+
+/* Angled (cut) corners, like the copying site */
+.site-header {
+  border-radius: 0;
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
+
+.company-scroll-stack > #company-story {
+  border-radius: 0;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px, 100% calc(100% - 28px),
+    calc(100% - 28px) 100%, 28px 100%, 0 calc(100% - 28px), 0 28px
+  );
+}
+
+.company-scroll-stack > #company {
+  border-radius: 14px;
+}
+
+#home.hero {
+  border-radius: 0;
+  clip-path: polygon(
+    0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%,
+    28px 100%, 0 calc(100% - 28px)
+  );
+}
