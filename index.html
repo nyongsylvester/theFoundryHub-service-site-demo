@@ -168,7 +168,16 @@
       function showView() {
         const hash = window.location.hash;
         const isCompany = companyHashes.includes(hash);
-        document.body.classList.toggle("view-company", isCompany);
+        
+        document.querySelectorAll(".site-nav a").forEach((link) => {
+          const href = link.getAttribute("href");
+          const isCurrent = href === hash || (isCompany && href === "#company");
+          if (isCurrent) {
+            link.setAttribute("aria-current", "page");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
 
               document.querySelectorAll(".site-nav a, .careers-link").forEach((link) => {
           const href = link.getAttribute("href");
