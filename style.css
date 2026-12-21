@@ -911,3 +911,7 @@ body.view-company {
   justify-content: flex-start;
   padding: 7rem 8% 4rem;
 }
+/* Blue panel moved down 0.05cm; hero and watermark stay put */
+.hero-project-stack > #projects {
+  margin-top: calc(-28px + 0.05cm);
+}
