@@ -1117,3 +1117,117 @@ html::-webkit-scrollbar-thumb:hover {
 #services {
   clip-path: none;
 }
+/* Footer */
+.site-footer {
+  padding: 4rem 8% 1.5rem;
+  background: #111111;
+  color: #ffffff;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-subscribe h3 {
+  margin: 0 0 1rem;
+  color: #ffffff;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.subscribe-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.subscribe-form input {
+  width: min(100%, 320px);
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+}
+
+.subscribe-form input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.subscribe-form input:focus {
+  border-color: #f4a653;
+  outline: none;
+}
+
+.subscribe-form button {
+  padding: 0.9rem 1.4rem;
+  border: 0;
+  border-radius: 4px;
+  background: #f4a653;
+  color: #111111;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.subscribe-form button:hover {
+  background: #e08f3a;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-icon {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  color: #ffffff;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.footer-wordmark {
+  margin: 3rem 0 2rem;
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.08);
+  font-size: 11vw;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
