@@ -1231,3 +1231,58 @@ html::-webkit-scrollbar-thumb:hover {
   display: flex;
   gap: 1.5rem;
 }
+/* Footer: white border, form on one line, socials on the right of it */
+.site-footer {
+  margin: 0 1rem 1rem;
+  padding: 3.5rem 3% 1.5rem;
+  border: 3px solid #ffffff;
+  border-radius: 14px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
+
+.footer-subscribe {
+  display: contents;
+}
+
+.footer-subscribe h3 {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.subscribe-form {
+  grid-column: 1;
+  flex-wrap: nowrap;
+}
+
+.subscribe-form input {
+  flex: 0 1 320px;
+  min-width: 0;
+}
+
+.subscribe-form button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.footer-socials {
+  grid-column: 2;
+  justify-self: end;
+}
+
+@media (max-width: 700px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-socials {
+    grid-column: 1;
+    justify-self: start;
+  }
+}
