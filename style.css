@@ -1699,7 +1699,7 @@ footer.site-footer {
 }
 /* Footer wordmark: faint but still visible */
 footer.site-footer .footer-wordmark {
-  color: rgba(255, 255, 255, 0.09);
+  color: rgba(255, 255, 255, 0.06);
 }
 /* Faint text at 0.23: footer (Stay Updated, icons, wordmark) and menu links */
 footer.site-footer {
