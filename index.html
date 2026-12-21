@@ -158,5 +158,71 @@
       window.addEventListener("hashchange", showView);
       showView();
     </script>
+        <div class="custom-scroller" aria-hidden="true">
+      <div class="custom-scroller-thumb"></div>
+    </div>
+
+    <script>
+      (function () {
+        const scroller = document.querySelector(".custom-scroller");
+        const root = document.documentElement;
+        const margin = 8;
+        let dragging = false;
+        let startY = 0;
+        let startScroll = 0;
+
+        function metrics() {
+          const view = window.innerHeight;
+          const total = root.scrollHeight;
+          const room = view - margin * 2;
+          const height = Math.max(48, (room * view) / total);
+          return { view, total, room, height, maxScroll: total - view };
+        }
+
+        function update() {
+          const m = metrics();
+          if (m.maxScroll <= 1) {
+            scroller.style.display = "none";
+            return;
+          }
+          scroller.style.display = "";
+          const top =
+            margin + (window.scrollY / m.maxScroll) * (m.room - m.height);
+          scroller.style.height = m.height + "px";
+          scroller.style.transform = "translateY(" + top + "px)";
+        }
+
+        scroller.addEventListener("pointerdown", (event) => {
+          dragging = true;
+          startY = event.clientY;
+          startScroll = window.scrollY;
+          scroller.setPointerCapture(event.pointerId);
+          scroller.classList.add("is-dragging");
+          event.preventDefault();
+        });
+
+        scroller.addEventListener("pointermove", (event) => {
+          if (!dragging) return;
+          const m = metrics();
+          const travel = m.room - m.height;
+          if (travel <= 0) return;
+          const delta = event.clientY - startY;
+          window.scrollTo(0, startScroll + delta * (m.maxScroll / travel));
+        });
+
+        function stopDrag() {
+          dragging = false;
+          scroller.classList.remove("is-dragging");
+        }
+
+        scroller.addEventListener("pointerup", stopDrag);
+        scroller.addEventListener("pointercancel", stopDrag);
+
+        window.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        new ResizeObserver(update).observe(document.body);
+        update();
+      })();
+    </script>
   </body>
 </html>
