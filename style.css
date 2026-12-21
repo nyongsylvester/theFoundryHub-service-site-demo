@@ -698,3 +698,41 @@ html {
     background-position: left bottom;
   }
 }
+/* New Company panel: blue background with the kiosk image centred */
+.company-scroll-stack > #company {
+  background: linear-gradient(90deg, #5a9acb 0%, #6db5dd 30%, #92cee9 72%, #96d0ea 100%);
+}
+
+.company-scroll-stack > #company::before {
+  content: none;
+}
+
+.company-storefront {
+  width: min(100%, 78vh, 760px);
+  width: min(100%, 78svh, 760px);
+  height: auto;
+  filter: none;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+
+@media (max-width: 600px) {
+  .company-scroll-stack > #company {
+    background: linear-gradient(135deg, #5898c8 0%, #6caed8 45%, #8ac6e4 100%);
+  }
+}
+
+/* Menu box border matches the page colour */
+.site-header {
+  border-color: #111111;
+}
+
+body.view-company .site-header {
+  border-color: #6caed8;
+}
