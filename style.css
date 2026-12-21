@@ -1109,3 +1109,7 @@ html::-webkit-scrollbar-thumb:hover {
 .custom-scroller.is-dragging .custom-scroller-thumb {
   background: #2a2d34;
 }
+/* Company image moved down a little */
+.company-storefront {
+  top: 2.5rem;
+}
