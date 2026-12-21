@@ -1688,3 +1688,7 @@ footer.site-footer .social-icon svg {
 footer.site-footer .footer-wordmark {
   font-weight: 700;
 }
+/* Footer wordmark: 50% less transparent */
+footer.site-footer .footer-wordmark {
+  color: rgba(255, 255, 255, 0.75);
+}
