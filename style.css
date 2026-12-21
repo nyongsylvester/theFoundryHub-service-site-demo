@@ -1113,3 +1113,7 @@ html::-webkit-scrollbar-thumb:hover {
 .company-storefront {
   top: 2.5rem;
 }
+/* No white behind the blue: straight bottom edge on the blue panel */
+#services {
+  clip-path: none;
+}
