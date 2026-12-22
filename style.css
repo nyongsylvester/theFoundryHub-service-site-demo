@@ -1740,3 +1740,15 @@ footer.site-footer .subscribe-form button {
 footer.site-footer .footer-bottom p {
   color: rgba(255, 255, 255, 0.7);
 }
+/* Stay Updated in light dark grey, icons back to dim, wordmark at 50% */
+footer.site-footer .footer-subscribe h3 {
+  color: #a9a9a9;
+}
+
+footer.site-footer .social-icon {
+  color: rgba(255, 255, 255, 0.23);
+}
+
+footer.site-footer .footer-wordmark {
+  color: rgba(255, 255, 255, 0.5);
+}
