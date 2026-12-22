@@ -1003,12 +1003,6 @@ body.view-company {
   color: #111111;
   font-size: clamp(1.8rem, 3.5vw, 2.8rem);
 }
-/* Plain blue panel: hide the text and cards inside it */
-.hero-project-stack > #projects .projects-panel,
-#services > * {
-  display: none;
-}
-
 #services {
   min-height: 50svh;
 }
@@ -1979,4 +1973,20 @@ footer.site-footer .subscribe-form button {
 /* Menu items: 0.05cm more space between them */
 .site-header .site-nav {
   gap: calc(0.15rem + 0.05cm);
+}
+/* Menu in capitals; Careers matches Contact; small cut corners */
+.site-header .site-nav a,
+.site-header .careers-link {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 0;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: calc(clamp(1.6rem, 2.5vw, 2.2rem) * 0.59);
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: uppercase;
+  clip-path: polygon(
+    6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px),
+    calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px
+  );
 }
