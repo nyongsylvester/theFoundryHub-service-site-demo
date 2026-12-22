@@ -167,7 +167,7 @@ footer {
   justify-content: space-between;
   gap: 2rem;
   padding: 1.25rem 5%;
-  background: #111111;
+  background: #3b3b3b;
 }
 
 .site-header .brand {
@@ -1589,7 +1589,7 @@ footer.site-footer {
   margin: 0 1rem;
   padding: 3rem 3.5% 2rem;
   border: 0;
-  background: #111111;
+  background: #3b3b3b;
   color: #ffffff;
   font-family: "Chakra Petch", Arial, sans-serif;
   clip-path: polygon(
@@ -1715,7 +1715,7 @@ footer.site-footer .footer-wordmark {
 }
 /* ===== Footer: colours matched to the copying site ===== */
 footer.site-footer {
-  background: #111111;
+  background: #3b3b3b;
 }
 
 footer.site-footer .footer-subscribe h3,
