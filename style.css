@@ -1795,6 +1795,8 @@ footer.site-footer::before {
     14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
     calc(100% - 14px) 100% , 14px 100%, 0 calc(100% - 14px), 0 14px
   );
+    );
+}
 /* Menu panel and footer panel: #1B1B1B at 100% */
 :root {
   --panel-bg: #1b1b1b;
@@ -1804,4 +1806,9 @@ footer.site-footer::before {
 body.view-company .site-header,
 footer.site-footer {
   filter: drop-shadow(5px 4px 0 #000000) drop-shadow(3px 2px 0 rgba(0, 0, 0, 0.45));
+}
+/* Footer wordmark: #252626 at 100% */
+footer.site-footer .footer-wordmark {
+  color: #252626;
+  opacity: 1;
 }
