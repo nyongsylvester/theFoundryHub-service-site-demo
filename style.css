@@ -1921,3 +1921,14 @@ footer.site-footer .subscribe-form button {
   background: #787979;
   color: #111111;
 }
+/* Newsletter hint text: same colour as Privacy Policy */
+footer.site-footer .subscribe-form input::placeholder {
+  color: #4e4e4e;
+  opacity: 1;
+}
+
+/* Subscribe: text in its old grey, background in the footer colour */
+footer.site-footer .subscribe-form button {
+  background: #1b1b1b;
+  color: #787979;
+}
