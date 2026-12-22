@@ -1796,3 +1796,13 @@ footer.site-footer::before {
     calc(100% - 14px) 100% , 14px 100%, 0 calc(100% - 14px), 0 14px
   );
 }
+/* Menu panel and footer panel: colour taken straight from the photo */
+:root {
+  --panel-bg: #2a2a27;
+}
+/* Echo shadow direction: to the right and down, like the copying site */
+.site-header,
+body.view-company .site-header,
+footer.site-footer {
+  filter: drop-shadow(5px 4px 0 #000000) drop-shadow(3px 2px 0 rgba(0, 0, 0, 0.45));
+}
