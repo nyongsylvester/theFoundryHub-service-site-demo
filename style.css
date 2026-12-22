@@ -1932,3 +1932,27 @@ footer.site-footer .subscribe-form button {
   background: #1b1b1b;
   color: #787979;
 }
+/* Menu texts: same size and colour as "Stay Updated" */
+.site-header .site-nav {
+  flex-wrap: nowrap;
+  gap: 0.15rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.site-header .site-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.site-header .site-nav a {
+  flex: 0 0 auto;
+  padding: 0.3rem 0.5rem;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  letter-spacing: 0.01em;
+}
+
+.site-header .site-nav a:not(:hover):not(:focus-visible):not(.is-active):not([aria-current="page"]) {
+  color: #787979;
+  opacity: 1;
+}
