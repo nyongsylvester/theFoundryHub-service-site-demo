@@ -1990,3 +1990,67 @@ footer.site-footer .subscribe-form button {
     calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px
   );
 }
+/* Company page: direction button sitting on the white front of the kiosk */
+.company-stage {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 78vh, 760px);
+  width: min(100%, 78svh, 760px);
+}
+
+.company-stage .company-storefront {
+  width: 100%;
+}
+
+.kiosk-arrow {
+  position: absolute;
+  top: 69%;
+  left: 60%;
+  z-index: 2;
+  display: grid;
+  width: 10.5%;
+  min-width: 40px;
+  aspect-ratio: 1;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  filter: drop-shadow(4px 4px 0 #1b1b1b);
+  transform: translate(-50%, -50%);
+  animation: kiosk-arrow-bounce 1.8s ease-in-out infinite;
+}
+
+.kiosk-arrow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #e8832c;
+  clip-path: polygon(
+    22% 0, 78% 0, 100% 22%, 100% 78%, 78% 100%, 22% 100%, 0 78%, 0 22%
+  );
+  transition: background-color 160ms ease;
+}
+
+.kiosk-arrow:hover::before,
+.kiosk-arrow:focus-visible::before {
+  background: #cf6f1d;
+}
+
+.kiosk-arrow svg {
+  width: 52%;
+  height: 52%;
+}
+
+@keyframes kiosk-arrow-bounce {
+  0%, 100% { transform: translate(-50%, -50%); }
+  50% { transform: translate(-50%, calc(-50% + 6px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kiosk-arrow {
+    animation: none;
+  }
+}
