@@ -161,14 +161,13 @@
           }, 250);
         }, 2000);
       }
-    </script>
-        <script>
       const companyHashes = ["#company", "#company-story"];
 
       function showView() {
         const hash = window.location.hash;
         const isCompany = companyHashes.includes(hash);
-        
+        document.body.classList.toggle("view-company", isCompany);
+
         document.querySelectorAll(".site-nav a").forEach((link) => {
           const href = link.getAttribute("href");
           const isCurrent = href === hash || (isCompany && href === "#company");
@@ -179,7 +178,7 @@
           }
         });
 
-              document.querySelectorAll(".site-nav a, .careers-link").forEach((link) => {
+        document.querySelectorAll(".site-nav a, .careers-link").forEach((link) => {
           const href = link.getAttribute("href");
           const active =
             href === hash || (href === "#company" && isCompany);
@@ -187,7 +186,7 @@
         });
 
         requestAnimationFrame(() => {
-          if (isCompany || !hash) {
+          if (isCompany || !hash || hash === "#home") {
             window.scrollTo(0, 0);
             return;
           }
@@ -197,8 +196,19 @@
       }
 
       window.addEventListener("hashchange", showView);
+
+      const brandLink = document.querySelector(".brand");
+      if (brandLink) {
+        brandLink.addEventListener("click", (event) => {
+          event.preventDefault();
+          if (window.location.hash !== "#home") {
+            history.pushState(null, "", "#home");
+          }
+          showView();
+        });
+      }
+
       showView();
-    </script>
         <div class="custom-scroller" aria-hidden="true">
       <div class="custom-scroller-thumb"></div>
     </div>
