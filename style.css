@@ -1964,3 +1964,7 @@ footer.site-footer .subscribe-form button {
   letter-spacing: normal;
   text-transform: none;
 }
+/* Menu texts: 20% smaller than "Stay Updated" size */
+.site-header .site-nav a {
+  font-size: calc(clamp(1.6rem, 2.5vw, 2.2rem) * 0.8);
+}
