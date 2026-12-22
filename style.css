@@ -1795,10 +1795,9 @@ footer.site-footer::before {
     14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
     calc(100% - 14px) 100% , 14px 100%, 0 calc(100% - 14px), 0 14px
   );
-}
-/* Menu panel and footer panel: colour taken straight from the photo */
+/* Menu panel and footer panel: #1B1B1B at 100% */
 :root {
-  --panel-bg: #2a2a27;
+  --panel-bg: #1b1b1b;
 }
 /* Echo shadow direction: to the right and down, like the copying site */
 .site-header,
