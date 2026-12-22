@@ -34,14 +34,21 @@
     <main>
     <div id="company-view" class="page-view">
       <div class="company-scroll-stack">
-        <section id="company" class="company-panel" aria-label="Company introduction">
-          <img
-            class="company-storefront"
-            src="Company%20panel.png"
-            alt="theFoundryhub kiosk illustration"
-            width="1080"
-            height="1080"
-          >
+      <section id="company" class="company-panel" aria-label="Company introduction">
+          <div class="company-stage">
+            <img
+              class="company-storefront"
+              src="Company%20panel.png"
+              alt="theFoundryhub kiosk illustration"
+              width="1080"
+              height="1080"
+            >
+            <button class="kiosk-arrow" type="button" aria-label="Scroll down to read more">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3.5v16M6 14l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+              </svg>
+            </button>
+          </div>
         </section>
 
         <section
@@ -288,6 +295,15 @@
         setHeaderBottom();
         window.addEventListener("resize", setHeaderBottom);
         window.addEventListener("load", setHeaderBottom);
+      })();
+    </script>
+        <script>
+      (function () {
+        const arrow = document.querySelector(".kiosk-arrow");
+        if (!arrow) return;
+        arrow.addEventListener("click", function () {
+          window.scrollTo({ top: window.innerHeight, behavior: "smooth" });
+        });
       })();
     </script>
   </body>
