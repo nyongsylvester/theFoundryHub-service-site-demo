@@ -1976,3 +1976,7 @@ footer.site-footer .subscribe-form button {
     align-items: center;
   }
 }
+/* Menu items: 0.05cm more space between them */
+.site-header .site-nav {
+  gap: calc(0.15rem + 0.05cm);
+}
