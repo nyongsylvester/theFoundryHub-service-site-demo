@@ -1968,3 +1968,11 @@ footer.site-footer .subscribe-form button {
 .site-header .site-nav a {
   font-size: calc(clamp(1.6rem, 2.5vw, 2.2rem) * 0.59);
 }
+/* Bigger menu panel, like the copying site */
+@media (min-width: 901px) {
+  .site-header {
+    box-sizing: border-box;
+    min-height: clamp(5.2rem, 5.5vw, 6.6rem);
+    align-items: center;
+  }
+}
