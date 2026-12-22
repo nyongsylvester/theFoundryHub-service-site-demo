@@ -1812,3 +1812,38 @@ footer.site-footer .footer-wordmark {
   color: #252626;
   opacity: 1;
 }
+/* Menu texts, "Stay Updated" and the social icons: #787979 at 100% */
+.site-header .site-nav a:not(:hover):not(:focus-visible):not(.is-active):not([aria-current="page"]) {
+  color: #787979;
+  opacity: 1;
+}
+
+footer.site-footer .footer-subscribe h3,
+footer.site-footer .social-icon {
+  color: #787979;
+  opacity: 1;
+}
+/* Copyright line, FAQ and Privacy Policy: #4E4E4E at 100% */
+footer.site-footer .footer-bottom,
+footer.site-footer .footer-bottom p,
+footer.site-footer .footer-links,
+footer.site-footer .footer-links span,
+footer.site-footer .footer-links a {
+  color: #4e4e4e;
+  opacity: 1;
+}
+/* Footer fine-tuning */
+footer.site-footer {
+  transform: translateY(-0.1cm);
+}
+
+footer.site-footer .footer-socials {
+  gap: calc(1.1rem + 0.05cm);
+  position: relative;
+  top: -0.08cm;
+}
+
+footer.site-footer .footer-bottom {
+  position: relative;
+  top: -0.08cm;
+}
