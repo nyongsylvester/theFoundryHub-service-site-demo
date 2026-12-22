@@ -1713,3 +1713,30 @@ footer.site-footer .footer-wordmark {
 .site-header .site-nav a:not(:hover):not(:focus-visible):not(.is-active):not([aria-current="page"]) {
   color: rgba(255, 255, 255, 0.16);
 }
+/* ===== Footer: colours matched to the copying site ===== */
+footer.site-footer {
+  background: #3b3b3b;
+}
+
+footer.site-footer .footer-subscribe h3,
+footer.site-footer .social-icon {
+  color: #ffffff;
+}
+
+footer.site-footer .subscribe-form input {
+  border: 2px solid #111111;
+  background: #2c2c2c;
+  color: #ffffff;
+}
+
+footer.site-footer .subscribe-form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+footer.site-footer .subscribe-form button {
+  border: 2px solid #111111;
+}
+
+footer.site-footer .footer-bottom p {
+  color: rgba(255, 255, 255, 0.7);
+}
