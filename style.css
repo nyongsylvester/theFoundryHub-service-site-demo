@@ -1897,3 +1897,27 @@ footer.site-footer .subscribe-form input::placeholder {
   color: #252626;
   opacity: 1;
 }
+/* Newsletter box and Subscribe: same cut corners as the menu bar */
+footer.site-footer .subscribe-form input,
+footer.site-footer .subscribe-form button {
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
+
+/* Newsletter box: footer colour, hint text 30% darker */
+footer.site-footer .subscribe-form input {
+  background: #1b1b1b;
+}
+
+footer.site-footer .subscribe-form input::placeholder {
+  color: #1a1b1b;
+  opacity: 1;
+}
+
+/* Subscribe: same colour as "Stay Updated" */
+footer.site-footer .subscribe-form button {
+  background: #787979;
+  color: #111111;
+}
