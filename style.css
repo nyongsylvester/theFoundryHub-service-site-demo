@@ -1956,3 +1956,11 @@ footer.site-footer .subscribe-form button {
   color: #787979;
   opacity: 1;
 }
+/* Menu texts: exactly like "Stay Updated" */
+.site-header .site-nav a {
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+}
