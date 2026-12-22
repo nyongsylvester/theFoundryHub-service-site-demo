@@ -1752,3 +1752,47 @@ footer.site-footer .social-icon {
 footer.site-footer .footer-wordmark {
   color: rgba(255, 255, 255, 0.5);
 }
+/* ===== Black echo shadow on the menu panel and the footer panel (all pages) ===== */
+.site-header,
+body.view-company .site-header {
+  background: transparent;
+  background-color: transparent;
+  clip-path: none;
+  isolation: isolate;
+  filter: drop-shadow(0 4px 0 #000000) drop-shadow(0 4px 0 rgba(0, 0, 0, 0.45));
+}
+
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  background: var(--panel-bg, #111111);
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
+
+footer.site-footer {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100svh - var(--header-bottom, 5.6rem) - 1rem - 9px);
+  border-top: 0;
+  background: transparent;
+  clip-path: none;
+  filter: drop-shadow(0 4px 0 #000000) drop-shadow(0 4px 0 rgba(0, 0, 0, 0.45));
+}
+
+footer.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--panel-bg, #111111);
+  box-shadow: inset 0 3px 0 #ffffff;
+  clip-path: polygon(
+    14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+    calc(100% - 14px) 100% , 14px 100%, 0 calc(100% - 14px), 0 14px
+  );
+}
