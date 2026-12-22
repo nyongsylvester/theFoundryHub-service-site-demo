@@ -1847,3 +1847,53 @@ footer.site-footer .footer-bottom {
   position: relative;
   top: -0.08cm;
 }
+/* Social icons: 0.02cm lower, 0.03cm bigger */
+footer.site-footer .footer-socials {
+  top: -0.06cm;
+}
+
+footer.site-footer .social-icon svg {
+  width: calc(28px + 0.03cm);
+  height: calc(28px + 0.03cm);
+}
+
+/* Newsletter box and Subscribe: black outline, cut corners, 0.03cm bigger */
+footer.site-footer .subscribe-form {
+  filter: drop-shadow(2px 0 0 #000000) drop-shadow(-2px 0 0 #000000)
+    drop-shadow(0 2px 0 #000000) drop-shadow(0 -2px 0 #000000);
+}
+
+footer.site-footer .subscribe-form input,
+footer.site-footer .subscribe-form button {
+  height: calc(3.1rem + 0.03cm);
+  border-radius: 0;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
+
+footer.site-footer .subscribe-form button {
+  padding-right: calc(2rem + 0.015cm);
+  padding-left: calc(2rem + 0.015cm);
+  box-shadow: none;
+}
+
+@media (min-width: 701px) {
+  footer.site-footer .subscribe-form input {
+    flex-basis: calc(min(34vw, 640px) + 0.03cm);
+  }
+}
+
+@media (max-width: 700px) {
+  footer.site-footer .subscribe-form button {
+    padding-right: calc(1.1rem + 0.015cm);
+    padding-left: calc(1.1rem + 0.015cm);
+  }
+}
+
+/* "Newsletter email" text in the wordmark colour */
+footer.site-footer .subscribe-form input::placeholder {
+  color: #252626;
+  opacity: 1;
+}
