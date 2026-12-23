@@ -2168,8 +2168,21 @@ body.view-company .site-header::before {
   font-weight: 590;
   letter-spacing: 0.05em;
 }
-/* ===== Home page: the blue panels become black, same as the hero ===== */
+/* ===== Home page: panels use the company page's blue (no clouds, no image) ===== */
 .hero-project-stack > #projects,
 #services {
+  background: linear-gradient(180deg, #8cc6fb 0%, #54a8fc 100%) fixed;
+}
+
+/* Home page: the black frame stays behind the menu panel when the blue passes under it */
+body:not(.view-company)::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 49;
+  height: var(--header-bottom, 5.6rem);
   background: #111111;
+  pointer-events: none;
 }
