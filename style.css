@@ -2168,3 +2168,8 @@ body.view-company .site-header::before {
   font-weight: 590;
   letter-spacing: 0.05em;
 }
+/* ===== Home page: the blue panels become black, same as the hero ===== */
+.hero-project-stack > #projects,
+#services {
+  background: #111111;
+}
