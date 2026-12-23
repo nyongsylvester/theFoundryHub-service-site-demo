@@ -2231,3 +2231,14 @@ body.view-company .company-scroll-stack > #company-story {
   overflow: hidden;
   visibility: hidden;
 }
+/* Company page: blue 0.59cm shorter, white showing below it */
+body.view-company .company-scroll-stack > #company {
+  min-height: calc(100svh - 2 * var(--g) - 0.59cm);
+  margin-bottom: 0.59cm;
+  box-shadow: 0 0.59cm 0 #ffffff;
+}
+
+/* Company page: taller white area before the footer */
+body.view-company .footer-section .footer-cta {
+  min-height: 100svh;
+}
