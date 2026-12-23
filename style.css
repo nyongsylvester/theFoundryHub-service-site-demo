@@ -2222,3 +2222,12 @@ body.view-company .company-scroll-stack > #company-story {
   border-radius: 0;
   clip-path: none;
 }
+/* Hide Approach and Contact for now; white starts right under the blue */
+#approach,
+#contact {
+  height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
