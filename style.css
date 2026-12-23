@@ -2214,3 +2214,7 @@ body.view-company .footer-section .footer-cta {
 }
 body.view-company .footer-section { background: #ffffff; }
 body.view-company .footer-section .footer-cta { min-height: 0; }
+/* White starts at the labels */
+.cw-top { min-height: 0; padding: 6rem 8% 2rem; }
+.cw-bottom { padding: 1rem 8% 4rem; }
+.cw-bottom .cw-row { margin-top: 0; }
