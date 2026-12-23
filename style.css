@@ -2119,3 +2119,15 @@ body:not(.view-company)::before {
 .hero-project-stack > #projects {
   margin-top: calc(-28px + 0.75cm);
 }
+/* Home: menu panel edges and corners match the blue panel */
+body:not(.view-company) .site-header {
+  left: 1rem;
+  right: 1rem;
+}
+body:not(.view-company) .site-header::before {
+  inset: 0;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px, 100% calc(100% - 28px),
+    calc(100% - 28px) 100%, 28px 100%, 0 calc(100% - 28px), 0 28px
+  );
+}
