@@ -2143,3 +2143,26 @@ footer.site-footer {
 .footer-section {
   padding-bottom: var(--g);
 }
+/* Menu panel: 0.035cm shorter, 0.08cm gap above it, black behind the gap on Home */
+@media (min-width: 901px) {
+  .site-header {
+    min-height: calc(clamp(5.2rem, 5.5vw, 6.6rem) - 0.035cm);
+  }
+}
+
+.site-header {
+  top: 0.08cm;
+  padding-top: calc(0.75rem - 0.035cm);
+}
+
+body:not(.view-company)::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 49;
+  height: 0.08cm;
+  background: #111111;
+  pointer-events: none;
+}
