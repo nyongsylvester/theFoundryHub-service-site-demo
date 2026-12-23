@@ -557,24 +557,6 @@ html {
 #home.hero {
   padding-top: 9rem;
 }
-/* Menu panel floats over the page, so the page colour shows around it */
-.site-header {
-  position: fixed;
-  top: 0.75rem;
-  right: 1rem;
-  left: 1rem;
-  margin: 0;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-html {
-  scroll-padding-top: 8rem;
-}
-
-#home.hero {
-  padding-top: 9rem;
-}
-
 /* Soft-cornered panels */
 .company-scroll-stack > #company,
 .company-scroll-stack > #company-story {
@@ -713,41 +695,6 @@ body.view-company {
     0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%,
     28px 100%, 0 calc(100% - 28px)
   );
-}
-/* Menu 25% larger + orange (sign colour from the company image) */
-:root {
-  --brand-orange: #f4a653;
-  --brand-orange-dark: #e08f3a;
-}
-
-.site-nav a {
-  padding: 0.8125rem 0.6875rem;
-  font-size: 1.5rem;
-}
-
-.careers-link {
-  padding: 0.875rem 1.125rem;
-  font-size: 1.025rem;
-  background-color: var(--brand-orange);
-}
-
-.careers-link:hover,
-.careers-link:focus-visible,
-.careers-link.is-active {
-  background-color: var(--brand-orange-dark);
-}
-
-.site-nav a:hover,
-.site-nav a:focus-visible,
-.site-nav a.is-active {
-  background: var(--brand-orange);
-  color: #ffffff;
-}
-
-@media (max-width: 900px) {
-  .site-nav a {
-    font-size: 1.31rem;
-  }
 }
 /* Menu (reduced 15%) + orange (sign colour from the company image) */
 :root {
@@ -924,9 +871,6 @@ body.view-company {
 #services h2 {
   color: #111111;
   font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-}
-#services {
-  min-height: 50svh;
 }
 #services {
   min-height: 50svh;
@@ -1711,7 +1655,6 @@ footer.site-footer::before {
     14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
     calc(100% - 14px) 100% , 14px 100%, 0 calc(100% - 14px), 0 14px
   );
-    );
 }
 /* Menu panel and footer panel: #1B1B1B at 100% */
 :root {
