@@ -2135,14 +2135,12 @@ body:not(.view-company) .site-header::before {
 :root {
   --edge: 1.4rem;
 }
-
 body:not(.view-company) .site-header,
 body.view-company .site-header {
   top: var(--edge);
   left: var(--edge);
   right: var(--edge);
 }
-
 body:not(.view-company) .site-header::before,
 body.view-company .site-header::before {
   inset: 0;
@@ -2151,14 +2149,22 @@ body.view-company .site-header::before {
     calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
   );
 }
-
 /* Keep the home page blue panel in line with the menu */
 .hero-project-stack > #projects,
 #services {
   width: calc(100vw - 2 * var(--edge));
   margin-left: calc(50% - 50vw + var(--edge));
 }
-
 #services {
   box-shadow: calc(-1 * var(--edge)) 0 0 #111111, var(--edge) 0 0 #111111;
+}
+/* Menu text size and spacing like the reference */
+.site-header .site-nav {
+  gap: clamp(0.35rem, 2.7vw, 2.5rem);
+}
+.site-header .site-nav a,
+.site-header .careers-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
 }
