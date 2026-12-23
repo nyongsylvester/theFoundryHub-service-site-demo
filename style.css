@@ -2204,3 +2204,21 @@ body:not(.view-company)::before {
 #services {
   box-shadow: none;
 }
+/* Menu panel: gaps back to 1.4rem (top, left, right) on Home and Company */
+body:not(.view-company) .site-header,
+body.view-company .site-header {
+  top: 1.4rem;
+  right: 1.4rem;
+  left: 1.4rem;
+}
+
+/* Company page: the black panel runs edge to edge, no border */
+body.view-company .company-scroll-stack > #company-story {
+  top: 0;
+  width: 100vw;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-left: calc(50% - 50vw);
+  border-radius: 0;
+  clip-path: none;
+}
