@@ -2185,3 +2185,33 @@ body.view-company .company-scroll-stack > #company {
 body.view-company .footer-section .footer-cta {
   min-height: 100svh;
 }
+/* Company page: white content area */
+.company-white {
+  position: relative;
+  z-index: 3;
+  width: calc(100vw - 2 * var(--g));
+  margin-left: calc(50% - 50vw + var(--g));
+  padding: 6rem 8%;
+  background: #ffffff;
+  color: #111111;
+}
+.company-white h2 {
+  max-width: 900px;
+  margin: 5rem 0 1rem;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.05;
+}
+.company-white h2:first-child { margin-top: 0; }
+.company-white p { max-width: 680px; line-height: 1.7; }
+.cw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+.cw-three strong { font-size: 3.5rem; }
+
+/* Remove the empty tall space added earlier */
+body.view-company .footer-section .footer-cta {
+  min-height: 0;
+}
