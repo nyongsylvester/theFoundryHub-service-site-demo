@@ -2173,3 +2173,23 @@ body:not(.view-company)::before {
     min-height: calc(clamp(5.2rem, 5.5vw, 6.6rem) - 1.1rem);
   }
 }
+.hero-project-stack::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  z-index: 0;
+  background: #111111;
+}
+/* Blue edges in line with the menu panel */
+.hero-project-stack > #projects,
+#services {
+  width: calc(100vw - 2rem);
+  margin-left: calc(50% - 50vw + 1rem);
+}
+/* Black side strips continue beside Services */
+#services {
+  box-shadow: -1rem 0 0 #111111, 1rem 0 0 #111111;
+}
