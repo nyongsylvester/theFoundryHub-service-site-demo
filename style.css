@@ -2164,7 +2164,7 @@ body.view-company .site-header::before {
 }
 .site-header .site-nav a,
 .site-header .careers-link {
-  font-size: 0.95rem;
-  font-weight: 550;
+  font-size: 1.05rem;
+  font-weight: 590;
   letter-spacing: 0.05em;
 }
