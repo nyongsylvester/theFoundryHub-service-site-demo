@@ -2215,31 +2215,35 @@ body.view-company .footer-section .footer-cta {
 body.view-company .footer-section .footer-cta {
   min-height: 0;
 }
-/* Company page: white top, orange down to the footer */
-:root {
-  --sign: #e8832c;
-}
-
+/* Company page: orange top, white from the numbers down */
 body.view-company .company-white {
   width: 100vw;
   margin-left: calc(50% - 50vw);
+  padding-bottom: calc(28px + 1rem);
+  background: #e8832c;
+}
+
+body.view-company .company-white.company-lower {
+  z-index: 4;
+  margin-top: -28px;
+  padding-top: 3rem;
+  padding-bottom: 6rem;
+  background: #ffffff;
   clip-path: polygon(
-    0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%,
-    28px 100%, 0 calc(100% - 28px)
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
   );
 }
 
-body.view-company .company-white.company-orange {
-  z-index: 2;
-  margin-top: -28px;
-  background: var(--sign);
-  clip-path: none;
+.company-white .cw-three {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
 }
 
-.company-orange .cw-grid:first-child {
+.company-lower .cw-grid:first-child {
   margin-top: 0;
 }
 
-body.view-company .footer-section {
-  background: var(--sign);
+.company-white .cw-three strong {
+  font-size: clamp(1.5rem, 6vw, 3.5rem);
 }
