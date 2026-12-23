@@ -2193,3 +2193,7 @@ body:not(.view-company)::before {
 #services {
   box-shadow: -1rem 0 0 #111111, 1rem 0 0 #111111;
 }
+/* Blue panel on the home page: 0.45cm lower */
+.hero-project-stack > #projects {
+  margin-top: calc(-28px + 0.75cm);
+}
