@@ -2186,3 +2186,21 @@ body:not(.view-company)::before {
   background: #111111;
   pointer-events: none;
 }
+/* ===== Home page: slim blue border like the footer, blue slides up behind the menu like the company page ===== */
+:root {
+  --edge: var(--g);
+}
+
+body:not(.view-company)::before {
+  display: none;
+}
+
+.hero-project-stack > #projects,
+#services {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+#services {
+  box-shadow: none;
+}
