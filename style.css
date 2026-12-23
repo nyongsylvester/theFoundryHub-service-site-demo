@@ -2168,14 +2168,3 @@ body.view-company .site-header::before {
   font-weight: 590;
   letter-spacing: 0.05em;
 }
-/* ===== Menu panel: 0.035cm shorter, 0.08cm more gap at the top ===== */
-:root {
-  --header-gap: 0.08cm;
-  --header-trim: 0.035cm;
-}
-
-.site-header,
-body.view-company .site-header {
-  top: calc(var(--g) + var(--header-gap));
-  min-height: calc(5.2rem - var(--header-trim));
-}
