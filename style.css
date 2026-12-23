@@ -2215,3 +2215,31 @@ body.view-company .footer-section .footer-cta {
 body.view-company .footer-section .footer-cta {
   min-height: 0;
 }
+/* Company page: white top, orange down to the footer */
+:root {
+  --sign: #e8832c;
+}
+
+body.view-company .company-white {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  clip-path: polygon(
+    0 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%,
+    28px 100%, 0 calc(100% - 28px)
+  );
+}
+
+body.view-company .company-white.company-orange {
+  z-index: 2;
+  margin-top: -28px;
+  background: var(--sign);
+  clip-path: none;
+}
+
+.company-orange .cw-grid:first-child {
+  margin-top: 0;
+}
+
+body.view-company .footer-section {
+  background: var(--sign);
+}
