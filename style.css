@@ -2124,3 +2124,22 @@ body.view-company .footer-section {
 .kiosk-arrow {
   top: calc(70.9% + 2.5rem);
 }
+/* ===== Home page (and every page): same thin border as the company page ===== */
+:root {
+  --g: 0.3rem;
+}
+
+.site-header {
+  top: var(--g);
+  right: var(--g);
+  left: var(--g);
+}
+
+footer.site-footer {
+  margin: 0 var(--g);
+  min-height: calc(100svh - var(--header-bottom, 5.6rem) - var(--g) - 9px);
+}
+
+.footer-section {
+  padding-bottom: var(--g);
+}
