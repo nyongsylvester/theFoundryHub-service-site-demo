@@ -2120,3 +2120,7 @@ body.view-company footer.site-footer {
 body.view-company .footer-section {
   padding-bottom: var(--g);
 }
+/* Direction button: exactly centred on the white front of the kiosk */
+.kiosk-arrow {
+  top: calc(70.9% + 2.5rem);
+}
