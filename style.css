@@ -2257,11 +2257,12 @@ body.view-company .company-white.company-lower {
   color: #111111;
 }
 .cw-top { padding: 6rem 8% 1rem; background: #e8832c; }
-.cw-bottom { padding: 3rem 8% 4rem; background: #ffffff; }
+.cw-bottom { min-height: 100svh; background: #ffffff; }
 .cw-split {
   position: relative;
   isolation: isolate;
   padding: 0 8%;
+  height: 6rem;
   background: #e8832c;
 }
 .cw-split::before {
@@ -2279,10 +2280,6 @@ body.view-company .company-white.company-lower {
   gap: 1rem;
 }
 .cw-labels { margin-top: 4rem; }
-.cw-split strong {
-  font-size: clamp(2rem, 6vw, 3.5rem);
-  line-height: 1.6;
-}
 .company-white h2 {
   margin: 4rem 0 1rem;
   font-size: clamp(2rem, 5vw, 4rem);
