@@ -2218,3 +2218,21 @@ body.view-company .footer-section .footer-cta { min-height: 0; }
 .cw-top { min-height: 0; padding: 6rem 8% 2rem; }
 .cw-bottom { padding: 1rem 8% 4rem; }
 .cw-bottom .cw-row { margin-top: 0; }
+/* Black panel lies over the bottom of the blue kiosk panel */
+body.view-company .company-scroll-stack > #company {
+  margin-bottom: 0;
+  box-shadow: none;
+}
+
+body.view-company .company-scroll-stack > #company-story {
+  top: var(--g);
+  width: calc(100vw - 2 * var(--g));
+  min-height: 100svh;
+  margin-top: -4rem;
+  margin-left: calc(50% - 50vw + var(--g));
+  border-radius: 0;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
