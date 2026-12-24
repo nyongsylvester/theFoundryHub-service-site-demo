@@ -2336,3 +2336,23 @@ body.view-company .cw-middle {
 body.view-company .cw-orange {
   clip-path: none;
 }
+/* Home: exactly the same blue as the Company page */
+.hero-project-stack > #projects,
+#services {
+  --img-size: min(78svh, 760px, calc(100vw - 2rem));
+  --img-top: calc(50% + 2.5rem - var(--img-size) / 2);
+  background: linear-gradient(
+    180deg,
+    #8cc6fb var(--img-top),
+    #84c1fc calc(var(--img-top) + var(--img-size) * 0.1),
+    #7bbbfb calc(var(--img-top) + var(--img-size) * 0.2),
+    #74b7fc calc(var(--img-top) + var(--img-size) * 0.3),
+    #6eb4fc calc(var(--img-top) + var(--img-size) * 0.4),
+    #68b1fc calc(var(--img-top) + var(--img-size) * 0.5),
+    #63aefc calc(var(--img-top) + var(--img-size) * 0.6),
+    #5eabfc calc(var(--img-top) + var(--img-size) * 0.7),
+    #58a9fc calc(var(--img-top) + var(--img-size) * 0.8),
+    #55a8fc calc(var(--img-top) + var(--img-size) * 0.9),
+    #54a8fc calc(var(--img-top) + var(--img-size))
+  ) fixed;
+}
