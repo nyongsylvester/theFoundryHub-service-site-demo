@@ -2291,3 +2291,14 @@ body.view-company .company-scroll-stack > #company-story {
 body.view-company .cw-top {
   padding-bottom: 40rem;
 }
+/* Orange: angled top corners with black behind them */
+body.view-company .company-white {
+  background: linear-gradient(#111111 0 60px, #e8832c 60px);
+}
+
+body.view-company .cw-top {
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
