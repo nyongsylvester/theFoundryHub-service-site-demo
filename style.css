@@ -2287,3 +2287,7 @@ body.view-company .company-scroll-stack > #company-story {
 body.view-company .company-scroll-stack > #company-story {
   margin-top: -0.10cm;
 }
+/* Taller orange section */
+body.view-company .cw-top {
+  padding-bottom: 14rem;
+}
