@@ -2302,3 +2302,13 @@ body.view-company .cw-top {
     100% 100%, 0 100%, 0 28px
   );
 }
+/* Black section between the orange and the white */
+.cw-middle {
+  height: calc(100svh + 7.5cm + 16rem + 28px);
+  margin-bottom: -28px;
+  background: #111111;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
