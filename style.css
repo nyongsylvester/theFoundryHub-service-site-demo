@@ -2322,3 +2322,17 @@ body.view-company .cw-orange {
     100% 100%, 0 100%, 0 28px
   );
 }
+/* Angled bottom corners on the black, orange behind them */
+body.view-company .cw-middle {
+  position: relative;
+  z-index: 1;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% calc(100% - 28px), calc(100% - 28px) 100%,
+    28px 100%, 0 calc(100% - 28px), 0 28px
+  );
+}
+
+body.view-company .cw-orange {
+  clip-path: none;
+}
