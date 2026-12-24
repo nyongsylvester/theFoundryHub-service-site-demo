@@ -2236,3 +2236,40 @@ body.view-company .company-scroll-stack > #company-story {
     100% 100%, 0 100%, 0 28px
   );
 }
+/* ===== Company page panels: final ===== */
+body.view-company .company-scroll-stack > #company {
+  margin-bottom: 0;
+  box-shadow: none;
+}
+
+/* Black lies on the bottom of the blue kiosk, with angled top corners */
+body.view-company .company-scroll-stack > #company-story {
+  top: var(--g);
+  width: calc(100vw - 2 * var(--g));
+  margin-top: -2.5cm;
+  margin-left: calc(50% - 50vw + var(--g));
+  min-height: calc(100svh + 2.5cm);
+  border-radius: 0;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
+
+/* Orange joins the black with no blue strip */
+body.view-company .company-white {
+  position: relative;
+  background: #e8832c;
+  box-shadow: 0 -2rem 0 #111111;
+}
+
+body.view-company .cw-top {
+  padding: 3rem 8% 2rem;
+  background: #e8832c;
+}
+
+/* White runs down to the black footer */
+body.view-company .cw-bottom,
+body.view-company .footer-section {
+  background: #ffffff;
+}
