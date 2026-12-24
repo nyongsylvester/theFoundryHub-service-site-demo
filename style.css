@@ -2273,3 +2273,8 @@ body.view-company .cw-bottom,
 body.view-company .footer-section {
   background: #ffffff;
 }
+/* Black starts below the kiosk and is 5cm longer */
+body.view-company .company-scroll-stack > #company-story {
+  margin-top: 1.5cm;
+  min-height: calc(100svh + 7.5cm);
+}
