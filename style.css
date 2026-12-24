@@ -2283,3 +2283,7 @@ body.view-company .company-scroll-stack > #company-story {
   margin-top: -1cm;
   min-height: calc(100svh + 7.5cm + 16rem);
 }
+/* Black panel 0.75cm lower, top and bottom */
+body.view-company .company-scroll-stack > #company-story {
+  margin-top: -0.25cm;
+}
