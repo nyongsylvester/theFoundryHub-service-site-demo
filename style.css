@@ -2514,3 +2514,15 @@ body .company-stage .kiosk-arrow:hover::before,
 body .company-stage .kiosk-arrow:focus-visible::before {
   background: #e8281a;
 }
+/* Arrow bounces from the top blue line to the bottom one */
+@media (prefers-reduced-motion: no-preference) {
+  body .company-stage .kiosk-arrow {
+    animation: kiosk-arrow-big-bounce 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes kiosk-arrow-big-bounce {
+  0%, 100% { transform: translate(-50%, -50%); }
+  25% { transform: translate(-50%, -71%); }
+  75% { transform: translate(-50%, -6%); }
+}
