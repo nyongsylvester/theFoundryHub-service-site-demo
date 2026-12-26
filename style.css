@@ -2358,22 +2358,33 @@ body.view-company .cw-orange {
 }
 body { margin: 0; font-family: system-ui, sans-serif; }
 /* Home: framed panel after the blue panel (starts at the menu bar top, ends at the screen bottom) */
+body:not(.view-company) {
+  background: #ffffff;
+}
 .frame-panel {
-  position: relative;
-  box-sizing: border-box;
-  width: calc(100vw - 2.8rem);
-  height: calc(100vh - 1.4rem);
-  height: calc(100svh - 1.4rem);
-  margin: 0 auto;
-  margin-left: calc(50% - 50vw + 1.4rem);
-  padding: calc(var(--header-bottom, 5.6rem) - 1.4rem + 0.4rem) 2.6rem 2.6rem;
-  background: #e8e9ec;
+  --band: 1.6rem;
+  isolation: isolate;
+  height: calc(100svh - var(--header-bottom, 6.6rem) - 2.8rem);
+  margin-top: 1.4rem;
+  margin-bottom: 1.4rem;
+  padding: var(--band);
+  background: #333333;
   clip-path: polygon(
-    28px 0, calc(100% - 28px) 0, 100% 28px, 100% calc(100% - 28px),
-    calc(100% - 28px) 100%, 28px 100%, 0 calc(100% - 28px), 0 28px
+    24px 0, calc(100% - 24px) 0, 100% 24px, 100% calc(100% - 24px),
+    calc(100% - 24px) 100%, 24px 100%, 0 calc(100% - 24px), 0 24px
   );
 }
-
+.frame-panel::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  z-index: -1;
+  background: #ffffff;
+  clip-path: polygon(
+    23.6px 0, calc(100% - 23.6px) 0, 100% 23.6px, 100% calc(100% - 23.6px),
+    calc(100% - 23.6px) 100%, 23.6px 100%, 0 calc(100% - 23.6px), 0 23.6px
+  );
+}
 .frame-inner {
   width: 100%;
   height: 100%;
