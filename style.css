@@ -2526,3 +2526,9 @@ body .company-stage .kiosk-arrow:focus-visible::before {
   25% { transform: translate(-50%, -71%); }
   75% { transform: translate(-50%, -6%); }
 }
+/* Arrow bounce: stop at the kiosk's base */
+@keyframes kiosk-arrow-big-bounce {
+  0%, 100% { transform: translate(-50%, -50%); }
+  25% { transform: translate(-50%, -71%); }
+  75% { transform: translate(-50%, -34%); }
+}
