@@ -2502,3 +2502,10 @@ body #home .hero-cta:focus-visible {
   border-color: #e8281a;
   color: #ffffff;
 }
+/* Kiosk arrow button in the brand red */
+body .company-stage .kiosk-arrow,
+body .company-stage .kiosk-arrow:hover,
+body .company-stage .kiosk-arrow:focus-visible {
+  background: #e8281a !important;
+  color: #ffffff;
+}
