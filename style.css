@@ -2490,3 +2490,15 @@ body .kiosk-arrow {
 body .company-tag span {
   background: #c22015;
 }
+/* Home: replace the green with the brand red */
+body #home .hero-kicker {
+  color: #e8281a;
+}
+
+body #home .hero-cta,
+body #home .hero-cta:hover,
+body #home .hero-cta:focus-visible {
+  background: #e8281a;
+  border-color: #e8281a;
+  color: #ffffff;
+}
