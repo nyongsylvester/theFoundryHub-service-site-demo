@@ -2357,7 +2357,6 @@ body.view-company .cw-orange {
   ) fixed;
 }
 body { margin: 0; font-family: system-ui, sans-serif; }
-/* Home: framed panel after the blue panel (starts at the menu bar top, ends at the screen bottom) */
 /* ===== Home frame panel (complete) ===== */
 body:not(.view-company) {
   background: #ffffff;
@@ -2383,7 +2382,7 @@ body:not(.view-company) .frame-panel {
 body:not(.view-company) .frame-panel::before {
   content: "";
   position: absolute;
-  inset: 1px;
+  inset: 1.7px;
   z-index: -1;
   background: #ffffff;
   clip-path: polygon(
