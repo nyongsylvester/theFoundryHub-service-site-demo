@@ -2421,3 +2421,34 @@ body:not(.view-company) .frame-panel {
   padding: 0;
   background: #e8832c;
 }
+/* Orange panel with the Company label */
+.home-orange {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100vw;
+  height: calc(100svh + 7.5cm + 16rem + 52px);
+  margin: -24px 0 0 calc(50% - 50vw);
+  padding: calc(24px + 11.5rem) 0 0;
+  background: #e8832c;
+  text-align: center;
+}
+.company-tag {
+  display: inline-block;
+  filter: drop-shadow(3px 3px 0 #3a1a0a);
+}
+.company-tag span {
+  display: block;
+  padding: 0.6rem 1.5rem;
+  background: #c4621a;
+  border: 2px solid #3a1a0a;
+  color: #ffffff;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
