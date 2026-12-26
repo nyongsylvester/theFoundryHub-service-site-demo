@@ -2532,3 +2532,20 @@ body .company-stage .kiosk-arrow:focus-visible::before {
   25% { transform: translate(-50%, -71%); }
   75% { transform: translate(-50%, -34%); }
 }
+/* Arrow bounce: stops at the blue line, moves like a bounce */
+@keyframes kiosk-arrow-big-bounce {
+  0%, 100% {
+    transform: translate(-50%, -66%);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  50% {
+    transform: translate(-50%, -34%);
+    animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body .company-stage .kiosk-arrow {
+    animation-duration: 1s;
+  }
+}
