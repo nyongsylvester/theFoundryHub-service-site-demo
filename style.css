@@ -2452,3 +2452,41 @@ body:not(.view-company) .frame-panel {
     calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
   );
 }
+/* Main brand red replaces the yellow/orange */
+:root {
+  --brand-orange: #e8281a;
+  --brand-orange-dark: #c22015;
+}
+/* Careers button, menu hover and the selected menu item */
+body .site-header .careers-link,
+body .site-header .site-nav a:hover,
+body .site-header .site-nav a:focus-visible,
+body .site-header .site-nav a.is-active {
+  background: #e8281a;
+  color: #ffffff;
+}
+/* "theFoundryHub · Lagos, Nigeria" */
+body .hero-kicker {
+  color: #e8281a;
+}
+/* Home panel after the showcase */
+body .home-orange {
+  background: #e8281a;
+}
+/* Company page sections after the black panel */
+body.view-company .company-white {
+  background: linear-gradient(#111111 0 60px, #e8281a 60px);
+}
+body.view-company .cw-top,
+body.view-company .cw-orange {
+  background: #e8281a;
+}
+/* Kiosk arrow button */
+body .kiosk-arrow {
+  background-color: #e8281a;
+  color: #ffffff;
+}
+/* "Company" label: darker red so it stands out */
+body .company-tag span {
+  background: #c22015;
+}
