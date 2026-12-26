@@ -2549,3 +2549,24 @@ body .company-stage .kiosk-arrow:focus-visible::before {
     animation-duration: 1s;
   }
 }
+/* Headline and intro under the Company label */
+body .home-orange .hub-headline {
+  margin: 1cm auto 0;
+  padding: 0 5%;
+  color: #ffffff;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: clamp(2.6rem, 9vw, 8rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+body .home-orange .hub-intro {
+  max-width: 720px;
+  margin: 1.5rem auto 0;
+  padding: 0 1.5rem;
+  color: #ffffff;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: clamp(1rem, 1.6vw, 1.35rem);
+  line-height: 1.6;
+  letter-spacing: 0.03em;
+}
