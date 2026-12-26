@@ -2421,3 +2421,35 @@ body:not(.view-company) .frame-panel {
   padding: 0;
   background: #e8832c;
 }
+/* "Company" badge on the orange panel */
+.home-orange {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: calc(24px + 11.5rem);
+}
+.home-badge {
+  filter: drop-shadow(3px 3px 0 #1b1b1b);
+}
+.home-badge a,
+.home-badge span {
+  display: block;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
+.home-badge a {
+  padding: 2px;
+  background: #1b1b1b;
+  text-decoration: none;
+}
+.home-badge span {
+  padding: 0.55rem 1.4rem;
+  background: #cf6f1d;
+  color: #787979;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
