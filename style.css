@@ -2596,3 +2596,24 @@ body .home-orange .learn-more:hover span,
 body .home-orange .learn-more:focus-visible span {
   background: #eeeeee;
 }
+/* Smaller "Company" label: 70% of its size */
+body .home-orange .company-tag span {
+  padding: 0.42rem 1.05rem;
+  font-size: 0.735rem;
+  border-width: 1.5px;
+  clip-path: polygon(
+    6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px),
+    calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px
+  );
+}
+
+/* Smaller "Learn More" button: 70% of its size */
+body .home-orange .learn-more span {
+  padding: 0.7rem 1.68rem;
+  font-size: 0.77rem;
+  border-width: 1.5px;
+  clip-path: polygon(
+    7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px),
+    calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px
+  );
+}
