@@ -2627,3 +2627,13 @@ body .home-orange .learn-more span {
   padding-left: 1.2rem;
   padding-right: 1.2rem;
 }
+/* "Company" and "Learn More": 12.3% bigger */
+body .home-orange .company-tag span {
+  padding: 0.487rem 0.898rem;
+  font-size: 0.852rem;
+}
+
+body .home-orange .learn-more span {
+  padding: 0.811rem 1.348rem;
+  font-size: 0.893rem;
+}
