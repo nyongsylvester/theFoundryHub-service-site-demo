@@ -2570,3 +2570,29 @@ body .home-orange .hub-intro {
   line-height: 1.6;
   letter-spacing: 0.03em;
 }
+/* White "Learn More" button with cut corners and a shadow below */
+body .home-orange .learn-more {
+  display: inline-block;
+  margin-top: 2rem;
+  text-decoration: none;
+  filter: drop-shadow(4px 5px 0 #3a1a0a);
+}
+body .home-orange .learn-more span {
+  display: block;
+  padding: 1rem 2.4rem;
+  background: #ffffff;
+  border: 2px solid #3a1a0a;
+  color: #1b1b1b;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  clip-path: polygon(
+    10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px),
+    calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px
+  );
+}
+body .home-orange .learn-more:hover span,
+body .home-orange .learn-more:focus-visible span {
+  background: #eeeeee;
+}
