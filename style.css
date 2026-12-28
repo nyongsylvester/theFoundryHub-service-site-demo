@@ -2771,7 +2771,7 @@ body .home-black {
 }
 .build-tag {
   display: inline-block;
-  padding: 1.5px;
+  padding: 3px;
   background: #777777;
 }
 .build-tag span {
@@ -2824,3 +2824,4 @@ body .home-black .build-title {
 .build-boxes span {
   font-size: 1.2rem;
 }
+  
