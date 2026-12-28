@@ -2811,3 +2811,16 @@ body .home-black .build-title {
   font-size: 1rem;
   font-weight: 700;
 }
+/* "What we build" section: text 20% bigger, label box 15% bigger */
+.build-tag span {
+  font-size: 1.08rem;
+  padding: 0.633rem 1.265rem;
+}
+
+body .home-black .build-title {
+  font-size: clamp(2.64rem, 6.24vw, 6rem);
+}
+
+.build-boxes span {
+  font-size: 1.2rem;
+}
