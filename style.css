@@ -2756,3 +2756,58 @@ body .home-black {
     100% 100%, 0 100%, 0 28px
   );
 }
+/* "What we build" on the black panel */
+body .home-black {
+  box-sizing: border-box;
+  padding: 8rem 3vw 0;
+  text-align: center;
+  font-family: "Chakra Petch", Arial, sans-serif;
+}
+.build-tag, .build-tag span, .build-boxes > div, .build-boxes span {
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
+.build-tag {
+  display: inline-block;
+  padding: 1.5px;
+  background: #777777;
+}
+.build-tag span {
+  display: block;
+  padding: 0.55rem 1.1rem;
+  background: #333333;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+body .home-black .build-title {
+  margin: 2rem 0 4rem;
+  color: #ffffff;
+  font-size: clamp(2.2rem, 5.2vw, 5rem);
+  line-height: 1.1;
+}
+.build-title em { color: #e8281a; font-style: normal; }
+.build-boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 2.8vw;
+  text-align: left;
+  filter: drop-shadow(4px 5px 0 #000000);
+}
+.build-boxes > div {
+  display: flex;
+  height: 22rem;
+  padding: 1.5px;
+  background: #555555;
+}
+.build-boxes span {
+  flex: 1;
+  padding: 1.8rem 1.4rem;
+  background: #262626;
+  color: #e8281a;
+  font-size: 1rem;
+  font-weight: 700;
+}
