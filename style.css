@@ -2670,3 +2670,13 @@ body .home-orange .hub-stats span {
     text-align: center;
   }
 }
+/* Spread the three figures: outer two move 2cm, middle stays */
+@media (min-width: 1150px) {
+  body .home-orange .hub-stats > div:first-child {
+    transform: translateX(-2cm);
+  }
+
+  body .home-orange .hub-stats > div:last-child {
+    transform: translateX(2cm);
+  }
+}
