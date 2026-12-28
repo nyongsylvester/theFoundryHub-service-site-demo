@@ -2696,12 +2696,12 @@ body .home-orange .hub-stats span {
 
 /* "Company" and "Learn More": 2% bigger, with box and border */
 body .home-orange .company-tag span {
-  font-size: 0.10rem;
-  padding: 0.578rem 1.052rem;
-  border-width: 1.59px;
+  font-size: 0.993rem;
+  padding: 0.568rem 1.047rem;
+  border-width: 1.53px;
 }
 body .home-orange .learn-more span {
-  font-size: 1.051rem;
-  padding: 0.956rem 1.580rem;
-  border-width: 1.63px;
+  font-size: 1.041rem;
+  padding: 0.946rem 1.572rem;
+  border-width: 1.53px;
 }
