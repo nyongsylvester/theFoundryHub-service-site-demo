@@ -2827,3 +2827,12 @@ body .home-black .build-title {
 .build-tag {
   filter: drop-shadow(0 0 1px #777777);
 }
+/* "What we build": black border, thin top/left, thick bottom/right */
+.build-tag {
+  padding: 2px 6px 6px 2px;
+  background: #000000;
+  filter: none;
+}
+  .build-tag span {
+  background: #777777;
+}
