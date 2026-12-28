@@ -2836,3 +2836,30 @@ body .home-black .build-title {
   .build-tag span {
   background: #777777;
 }
+/* One style for "What we build", "Company" and "Learn More" */
+body .build-tag,
+body .home-orange .company-tag,
+body .home-orange .learn-more {
+  display: inline-block;
+  padding: 2px 6px 6px 2px;
+  background: #000000;
+  filter: none;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
+
+body .build-tag span,
+body .home-orange .company-tag span,
+body .home-orange .learn-more span,
+body .home-orange .learn-more:hover span {
+  display: block;
+  border: 0;
+  background: #777777;
+  color: #ffffff;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
