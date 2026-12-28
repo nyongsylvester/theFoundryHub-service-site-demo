@@ -2863,3 +2863,20 @@ body .home-orange .learn-more:hover span {
     calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
   );
 }
+/* "Learn More": white box, dark text */
+body .home-orange .learn-more span,
+body .home-orange .learn-more:hover span {
+  background: #ffffff;
+  color: #1b1b1b;
+}
+
+/* "Company": red box, lettering like "Clients served" */
+body .home-orange .company-tag span {
+  background: #e8281a;
+  color: #F6D5C8;
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: clamp(0.825rem, 1.32vw, 1.155rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
