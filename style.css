@@ -2824,4 +2824,6 @@ body .home-black .build-title {
 .build-boxes span {
   font-size: 1.2rem;
 }
-  
+.build-tag {
+  filter: drop-shadow(0 0 1px #777777);
+}
