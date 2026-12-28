@@ -2679,27 +2679,29 @@ body .home-orange .hub-stats span {
   body .home-orange .hub-stats > div:last-child {
     transform: translateX(2cm);
   }
+/* Headline, sentence and figures: 10% bigger */
+body .home-orange .hub-headline {
+  font-size: clamp(2.86rem, 9.9vw, 8.8rem);
 }
-/* Black figures and labels */
-body .home-orange .hub-stats strong,
+body .home-orange .hub-intro {
+  max-width: 792px;
+  font-size: clamp(1.1rem, 1.76vw, 1.485rem);
+}
+body .home-orange .hub-stats strong {
+  font-size: clamp(3.08rem, 7.7vw, 6.6rem);
+}
 body .home-orange .hub-stats span {
-  color: #000000;
+  font-size: clamp(0.825rem, 1.32vw, 1.155rem);
 }
-/* Labels white, figures stay black */
-body .home-orange .hub-stats span {
-  color: #ffffff;
-}
-/* "Company" and the three labels in soft peach */
-body .home-orange .company-tag span,
-body .home-orange .hub-stats span {
-  color: #F6D5C8;
-}
+
+/* "Company" and "Learn More": 2% bigger, with box and border */
 body .home-orange .company-tag span {
-  color: #F6D5C8;
+  font-size: 0.10rem;
+  padding: 0.578rem 1.052rem;
+  border-width: 1.59px;
 }
-2026
-Building brands since
-1
-Discipline, one team
-10+
-Clients served
+body .home-orange .learn-more span {
+  font-size: 1.051rem;
+  padding: 0.956rem 1.580rem;
+  border-width: 1.63px;
+}
