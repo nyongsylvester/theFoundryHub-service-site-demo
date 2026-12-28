@@ -2896,3 +2896,8 @@ body .home-orange .company-tag span {
     height: calc(22rem + 2cm);
   }
 }
+/* Number boxes: same shape as the reference */
+body .home-black .build-boxes > div {
+  height: auto;
+  aspect-ratio: 345 / 325;
+}
