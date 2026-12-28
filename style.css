@@ -2880,3 +2880,19 @@ body .home-orange .company-tag span {
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+/* "What we build": spacing and box size like the reference */
+@media (min-width: 901px) {
+  body .home-black {
+    padding: 12rem 3.4vw 0;
+  }
+  body .home-black .build-title {
+    margin: 2rem 0 5.75rem;
+  }
+  body .home-black .build-boxes {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3.7vw;
+  }
+  body .home-black .build-boxes > div {
+    height: calc(22rem + 2cm);
+  }
+}
