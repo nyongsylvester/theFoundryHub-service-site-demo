@@ -2705,3 +2705,6 @@ body .home-orange .learn-more span {
   padding: 0.946rem 1.572rem;
   border-width: 1.53px;
 }
+body .home-orange .company-tag span {
+  color: #F6D5C8;
+}
