@@ -316,5 +316,21 @@
         });
       })();
     </script>
+            arrow.addEventListener("click", function () {
+          window.scrollTo({ top: window.innerHeight, behavior: "smooth" });
+        });
+      })();
+    </script>
+
+    <script>
+      setTimeout(function () {
+        var box = document.querySelector('.hub-stats > div:first-child');
+        if (!box) return;
+        box.querySelector('strong').textContent = '1';
+        box.querySelector('span').textContent = 'Year of building brands';
+      }, 5 * 60 * 1000);
+    </script>
+  </body>
+</html>
   </body>
 </html>
