@@ -2685,3 +2685,7 @@ body .home-orange .hub-stats strong,
 body .home-orange .hub-stats span {
   color: #000000;
 }
+/* Labels white, figures stay black */
+body .home-orange .hub-stats span {
+  color: #ffffff;
+}
