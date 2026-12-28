@@ -2722,3 +2722,37 @@ body .home-orange .company-tag span {
     100% 100%, 0 100%, 0 30px
   );
 }
+/* Home: black, then red, then white, then footer */
+body .home-black {
+  clip-path: polygon(
+    30px 0, calc(100% - 30px) 0, 100% 30px,
+    100% calc(100% - 30px), calc(100% - 30px) 100%,
+    30px 100%, 0 calc(100% - 30px), 0 30px
+  );
+}
+
+.home-red,
+.home-white {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding: 0;
+}
+
+.home-red {
+  z-index: 1;
+  height: calc(100svh - var(--header-bottom, 5.6rem) - var(--g) - 9px + 58px);
+  margin-top: -30px;
+  background: #e8281a;
+}
+
+.home-white {
+  z-index: 2;
+  min-height: 100svh;
+  margin-top: -28px;
+  background: #ffffff;
+  clip-path: polygon(
+    28px 0, calc(100% - 28px) 0, 100% 28px,
+    100% 100%, 0 100%, 0 28px
+  );
+}
