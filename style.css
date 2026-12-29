@@ -2921,3 +2921,26 @@ body .home-black .build-boxes > div:hover,
 body .home-black .build-boxes > div:active {
   padding: 2px;
 }
+/* ===== Learn More: no underline, evenly spaced between the sentence and the three figures ===== */
+body .home-orange .learn-more,
+body .home-orange .learn-more:hover,
+body .home-orange .learn-more:focus,
+body .home-orange .learn-more:focus-visible,
+body .home-orange .learn-more span {
+  text-decoration: none;
+}
+
+body .home-orange .learn-more {
+  margin-top: 2.5rem;
+}
+
+body .home-orange .learn-more span {
+  font-family: "Chakra Petch", Arial, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+body .home-orange .hub-stats {
+  margin-top: 2.2rem;
+}
