@@ -2572,10 +2572,15 @@ body .home-orange .hub-intro {
 }
 /* White "Learn More" button with cut corners and a shadow below */
 body .home-orange .learn-more {
-  display: inline-block;
-  margin-top: 2rem;
-  text-decoration: none;
-  filter: drop-shadow(4px 5px 0 #3a1a0a);
+  padding: 2px 6px 6px 2px;
+  background: #000000;
+  filter: none;
+  transition: padding 180ms ease;
+}
+body .home-orange .learn-more:hover,
+body .home-orange .learn-more:focus-visible,
+body .home-orange .learn-more:active {
+  padding: 2px 2px 2px 2px;
 }
 body .home-orange .learn-more span {
   display: block;
