@@ -2944,3 +2944,28 @@ body .home-orange .learn-more span {
 body .home-orange .hub-stats {
   margin-top: 2.2rem;
 }
+/* ===== Learn More 15% bigger, figures 2cm lower, hover no longer moves the figures ===== */
+body .home-orange .learn-more span {
+  padding: 1.088rem 1.808rem;
+  font-size: 1.3225rem;
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px
+  );
+}
+
+body .home-orange .learn-more {
+  transition: padding 180ms ease, margin 180ms ease;
+}
+
+body .home-orange .learn-more:hover,
+body .home-orange .learn-more:focus-visible,
+body .home-orange .learn-more:active {
+  margin-right: 4px;
+  margin-bottom: 4px;
+}
+
+body .home-orange .hub-stats {
+  margin-top: calc(2.2rem + 2cm);
+}
+  
