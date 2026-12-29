@@ -2901,3 +2901,18 @@ body .home-black .build-boxes > div {
   height: auto;
   aspect-ratio: 345 / 325;
 }
+/* Number boxes: same border as the labels, closes on hover */
+body .home-black .build-boxes {
+  filter: none;
+}
+
+body .home-black .build-boxes > div {
+  padding: 2px 6px 6px 2px;
+  background: #000000;
+  transition: padding 180ms ease;
+}
+
+body .home-black .build-boxes > div:hover,
+body .home-black .build-boxes > div:active {
+  padding: 2px;
+}
