@@ -3020,3 +3020,43 @@ body .home-orange .hub-stats {
     background: #e8281a;
   }
 }
+html body .site-header.site-header::before,
+html body .site-header.site-header::after {
+  clip-path: polygon(
+    12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px),
+    calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px
+  );
+}
+html body .site-header.site-header::before,
+html body .site-header.site-header::after {
+  clip-path: polygon(
+    20px 0, calc(100% - 20px) 0, 100% 20px, 100% calc(100% - 20px),
+    calc(100% - 20px) 100%, 20px 100%, 0 calc(100% - 20px), 0 20px
+  );
+}
+/* Menu bar corners like the copying site: short diagonal, long straight side */
+html body .site-header.site-header {
+  --cut: 8px;
+}
+
+html body .site-header.site-header::before {
+  clip-path: polygon(
+    var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut),
+    100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%,
+    var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut)
+  ) !important;
+}
+
+html body .site-header.site-header::after {
+  clip-path: polygon(
+    calc(var(--cut) - 1.2px) 0, calc(100% - var(--cut) + 1.2px) 0,
+    100% calc(var(--cut) - 1.2px), 100% calc(100% - var(--cut) + 1.2px),
+    calc(100% - var(--cut) + 1.2px) 100%, calc(var(--cut) - 1.2px) 100%,
+    0 calc(100% - var(--cut) + 1.2px), 0 calc(var(--cut) - 1.2px)
+  ) !important;
+}
+/* Menu shadow: 15% shorter downward, all pages */
+html body .site-header.site-header {
+  filter: drop-shadow(5px 3.4px 0 #000000)
+    drop-shadow(3px 1.7px 0 rgba(0, 0, 0, 0.45));
+}
