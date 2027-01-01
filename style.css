@@ -2684,6 +2684,7 @@ body .home-orange .hub-stats span {
   body .home-orange .hub-stats > div:last-child {
     transform: translateX(2cm);
   }
+}
 /* Headline, sentence and figures: 10% bigger */
 body .home-orange .hub-headline {
   font-size: clamp(2.86rem, 9.9vw, 8.8rem);
@@ -2967,5 +2968,54 @@ body .home-orange .learn-more:active {
 
 body .home-orange .hub-stats {
   margin-top: calc(2.2rem + 2cm);
+/* Menu bar matched to the reference */
+@media (min-width: 901px) {
+  html body .site-header.site-header {
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    height: 64px;
+    min-height: 64px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border: 0;
+    align-items: center;
+    align-content: center;
+  }
+  html body .site-header.site-header::before,
+  html body .site-header.site-header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: #0a0a0a;
+    clip-path: polygon(
+      14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px),
+      calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px
+    );
+  }
+  html body .site-header.site-header::after {
+    inset: 2px;
+    background: #1a1a1a;
+  }
+  html body .site-header.site-header .site-nav {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  html body .site-header.site-header .site-nav a,
+  html body .site-header.site-header .careers-link {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+  }
+  html body .site-header.site-header .site-nav a:not(:hover):not(:focus-visible):not(.is-active):not([aria-current="page"]) {
+    color: #999999;
+  }
+  html body .site-header.site-header .careers-link {
+    font-weight: 500;
+    letter-spacing: 1.4px;
+    color: #ffffff;
+    background: #e8281a;
+  }
 }
-  
