@@ -340,5 +340,15 @@
     </script>
   </body>
 </html>
+<script>
+  (function () {
+    var menu = document.querySelector('.site-header');
+    function update() {
+      menu.classList.toggle('is-scrolled', window.scrollY > 10);
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>
   </body>
 </html>

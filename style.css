@@ -3069,9 +3069,20 @@ html body .site-header.site-header::before {
   background: #1a1a1a;
 }
 html body .site-header.site-header.is-scrolled {
-  transform: translateY(-0.43cm);
+  transform: translateY(-0.13cm);
   filter: drop-shadow(0 2px 0 #000000);
 }
 html body .site-header.site-header.is-scrolled::before {
   background: #0a0a0a;
+}
+/* Hero text: 20% smaller than the original sizes */
+body #home .hero-kicker {
+  font-size: 0.748rem;
+}
+
+body #home h1.hero-title {
+  font-size: clamp(1.77rem, 5.1vw, 4.08rem);
+}
+body #home .hero-description {
+  font-size: clamp(0.82rem, 1.5vw, 1.22rem);
 }
