@@ -3057,6 +3057,6 @@ html body .site-header.site-header::after {
 }
 /* Menu shadow: 15% shorter downward, all pages */
 html body .site-header.site-header {
-  filter: drop-shadow(5px 3.4px 0 #000000)
+    filter: drop-shadow(0 12px 0 red);
     drop-shadow(3px 1.7px 0 rgba(0, 0, 0, 0.45));
 }
