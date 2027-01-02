@@ -3057,6 +3057,21 @@ html body .site-header.site-header::after {
 }
 /* Menu shadow: 15% shorter downward, all pages */
 html body .site-header.site-header {
-    filter: drop-shadow(0 12px 0 red);
+      filter: drop-shadow(5px 2px 0 #000000);
     drop-shadow(3px 1.7px 0 rgba(0, 0, 0, 0.45));
+}
+/* Menu: plain at the top, lifts with a thin outline on scroll */
+html body .site-header.site-header {
+  filter: none;
+  transition: transform 220ms ease, filter 220ms ease;
+}
+html body .site-header.site-header::before {
+  background: #1a1a1a;
+}
+html body .site-header.site-header.is-scrolled {
+  transform: translateY(-0.43cm);
+  filter: drop-shadow(0 2px 0 #000000);
+}
+html body .site-header.site-header.is-scrolled::before {
+  background: #0a0a0a;
 }
